@@ -1,49 +1,68 @@
 # Gemini Visible Watermark Removal Benchmark
 
-How well do four tools remove the visible Gemini sparkle while preserving the surrounding image? We tested the same 40 Nano Banana Pro images on November 19, 2026. Every input had a visible watermark in the bottom-right corner.
+How well can a tool remove the Gemini sparkle without damaging nearby details? The GemClean team compares tools on the same images using blind AI review and a [fixed scoring rubric](#how-scoring-works).
 
 ## Results
 
 <!-- scores -->
 
-**v1 · 2026-11-19 (SGT)**
+| Method | Score / 100 ↑ | Zero-score images ↓ | No detection ↓ |
+| --- | ---: | ---: | ---: |
+| GemClean | 77.9 | 3 | 0 |
+| geminiwatermark.io | 36.5 | 14 | 0 |
+| geminiwatermarkremover.io | 32.7 | 15 | 0 |
+| gradually.ai | 16.2 | 28 | 12 |
 
-| Method | Tested (SGT) | Score / 100 | Range across passes | No output / tested |
-| --- | --- | ---: | ---: | ---: |
-| GemClean | 2026-11-19 | 77.9 | 76.2–80.0 | 0/40 |
-| geminiwatermark.io | 2026-11-19 | 36.5 | 33.8–39.4 | 0/40 |
-| geminiwatermarkremover.io | 2026-11-19 | 32.7 | 30.0–35.0 | 0/40 |
-| gradually.ai | 2026-11-19 | 16.2 | 16.2–16.2 | 12/40 |
-
-[Run settings](runs/2026-11-19-v1/run.json) · [Per-image scores](runs/2026-11-19-v1/scores.csv) · [Responses and output hashes](runs/2026-11-19-v1/results.csv)
+[Dataset v1](datasets/v1.csv) · [Run details](runs/2026-11-19-v1/run.json) · [Per-image scores](runs/2026-11-19-v1/scores.csv) · [Tool responses](runs/2026-11-19-v1/results.csv)
 
 <!-- /scores -->
 
-GemClean had the highest mean score on this set. **GemClean ran locally** on a CPU in FP32. The three other methods ran through their public websites. The GemClean team collected the outputs and maintains this benchmark.
+Higher scores mean less visible residue and less damage. **No detection** counts cases where the tool reported no watermark. Every input has one, so these cases are included in **zero-score images**.
 
-The score measures visible residue and new damage in a native 384 × 384 corner crop. Higher is better. Each method's score averages three blind AI passes over all 40 images. The range shows the lowest and highest pass means. A confirmed “no watermark detected” response scores zero and stays in the denominator.
+## How scoring works
+
+An AI judge sees only the bottom-right 384 × 384 pixels at native resolution. We shuffle the crops and hide tool names. One check shows the output alone. A separate check pairs it with the input. A script converts their observations into points.
+
+| What the judge sees | Base points |
+| --- | ---: |
+| A recognizable sparkle in the output alone | 0 |
+| A matching trace only when comparing the output with the input | 50 |
+| Neither check finds evidence of the watermark in the output | 100 |
+
+Two kinds of **new damage** each cost half the base points. One is a broken detail, such as a missing stroke in a letter. The other is a visible patch, smear or seam. A trace visible only by comparison plus a new patch earns **25 points**. Unchanged crops always earn zero.
+
+We average three blind passes per image, then average across all images, including zeros. The result is a **mean quality score** out of 100. Small differences can reflect [variation between judgments](METHOD.md#repeatability).
+
+[Full rubric](METHOD.md#what-the-judge-sees) · [Judge prompts](judge.json) · [Recorded observations](judgments/2026-12-12)
+
+## Examples
+
+Open a crop to inspect it at full size. The numbers below the outputs are three-pass means.
+
+| Method | p016 · Upholstery | p070 · Flatbread | p041 · Staircase |
+| --- | :---: | :---: | :---: |
+| Input | ![p016 Input – Sofa and rug](https://gemclean.app/benchmarks/gemini-visible-40/p016-input.webp) | ![p070 Input – Crust against black](https://gemclean.app/benchmarks/gemini-visible-40/p070-input.webp) | ![p041 Input – Glass stairs](https://gemclean.app/benchmarks/gemini-visible-40/p041-input.webp) |
+| GemClean | ![p016 GemClean – Sofa and rug](https://gemclean.app/benchmarks/gemini-visible-40/p016-gemclean.webp)<br>100 | ![p070 GemClean – Crust against black](https://gemclean.app/benchmarks/gemini-visible-40/p070-gemclean.webp)<br>16.7 | ![p041 GemClean – Glass stairs](https://gemclean.app/benchmarks/gemini-visible-40/p041-gemclean.webp)<br>0 |
+| geminiwatermark.io | ![p016 geminiwatermark.io – Sofa and rug](https://gemclean.app/benchmarks/gemini-visible-40/p016-tool-a.webp)<br>0 | ![p070 geminiwatermark.io – Crust against black](https://gemclean.app/benchmarks/gemini-visible-40/p070-tool-a.webp)<br>66.7 | ![p041 geminiwatermark.io – Glass stairs](https://gemclean.app/benchmarks/gemini-visible-40/p041-tool-a.webp)<br>0 |
+| geminiwatermarkremover.io | ![p016 geminiwatermarkremover.io – Sofa and rug](https://gemclean.app/benchmarks/gemini-visible-40/p016-tool-b.webp)<br>0 | ![p070 geminiwatermarkremover.io – Crust against black](https://gemclean.app/benchmarks/gemini-visible-40/p070-tool-b.webp)<br>66.7 | ![p041 geminiwatermarkremover.io – Glass stairs](https://gemclean.app/benchmarks/gemini-visible-40/p041-tool-b.webp)<br>0 |
+| gradually.ai | ![p016 gradually.ai – Sofa and rug](https://gemclean.app/benchmarks/gemini-visible-40/p016-tool-c.webp)<br>0 | ![p070 gradually.ai – Crust against black](https://gemclean.app/benchmarks/gemini-visible-40/p070-tool-c.webp)<br>50 | ![p041 gradually.ai – Glass stairs](https://gemclean.app/benchmarks/gemini-visible-40/p041-tool-c.webp)<br>0 |
+
+**Why 66.7 on `p070`?** Look below the crust in the geminiwatermark.io output. One pass found a faint sparkle by comparison (50), another found a grainy patch (50), and the third found neither (100). The mean is 66.7. [See the three readings](METHOD.md#worked-example)
+
+[All comparison panels (ZIP)](https://gemclean.app/benchmarks/gemini-visible-40/blind-crops.zip) · [How to identify the tools](METHOD.md#reproduction)
 
 ## Dataset v1
 
-The 40 images come from Goku OpenLab's Nano Banana Pro collection. We screened 100 candidates in a fixed pseudorandom order to find 40 visible marks. This set measures removal on confirmed positives. It cannot estimate how often Gemini adds a mark or how often a tool edits an unmarked image.
+We screened 100 candidates from Goku OpenLab’s Nano Banana Pro collection in a fixed pseudorandom order and kept 40 with a visible bottom-right sparkle. This measures removal on marked images. It cannot tell us how tools treat unmarked images or how often Gemini adds a watermark.
 
-[Dataset and selection](datasets/README.md) · [40 source links and fingerprints](datasets/v1.csv) · [Screening log](datasets/sampling.json)
+[Source and selection](datasets/README.md) · [Screening log](datasets/sampling.json) · [Test conditions](METHOD.md#what-was-tested)
 
-## How to read the scores
+## Recalculate the scores
 
-The [November report](https://gemclean.app/blog/gemini-watermark-remover-benchmark) used human review. On December 12, 2026, we scored the **saved November outputs** with a fixed visual rubric. For example, GemClean's 77.9 is a mean out of 100. It does not represent a percentage of images approved by a reviewer.
-
-The model first sees the output alone. A separate context checks the output against its input for a matching trace, broken details or a new patch. [Scoring rules and worked example](METHOD.md) · [Exact prompts](judge.json) · [Anonymous comparison panels](https://gemclean.app/benchmarks/gemini-visible-40/blind-crops.zip)
-
-A [diagnostic repeat](METHOD.md#repeatability) kept the same ordering, although one paired judge missed seven of eight marked controls. Treat small score differences cautiously. The repeat has no effect on the main table.
-
-## Recalculate locally
-
-Run the following from the repository root with Python 3.9 or newer. No network, model access or image downloads are needed to verify the saved scores.
+From the repository root, run the following with Python 3.9 or newer.
 
 ```sh
-python3 -B score.py
-python3 -B score.py --repeat 2026-12-12
+python3 score.py
 ```
 
-[What can be reproduced](METHOD.md#reproduction) · [Recorded visual observations](judgments/2026-12-12)
+This checks the saved observations and recalculates the scores offline. [Repeating the visual review](METHOD.md#reproduction) also requires the original files and model access.

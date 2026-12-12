@@ -76,15 +76,15 @@ def prepare(index, out, replay):
                   after=' '.join(hashes[dst])) for src, dst, _ in sorted(keys.values())]
     if replay:
         check(rows(ROOT / 'judgments' / replay / 'pairs.csv') == table, 'Replay view mismatch')
-    spec = json.loads((ROOT / 'judge.json').read_text())
+    spec = json.loads((ROOT / 'judge.json').read_text(encoding='utf-8'))
     out.mkdir()
     (out / 'pairs.csv').write_bytes(as_csv(table).encode())
-    (out / 'judge.sha256').write_text(sha(ROOT / 'judge.json'))
+    (out / 'judge.sha256').write_text(sha(ROOT / 'judge.json'), encoding='utf-8')
     for stage in STAGES:
         for p in PASSES:
             folder = out / f'{stage}-{p}'
             folder.mkdir()
-            (folder / 'prompt.txt').write_text(spec[f'{stage}_prompt'] + '\n')
+            (folder / 'prompt.txt').write_text(spec[f'{stage}_prompt'] + '\n', encoding='utf-8')
             for n, (role, k) in enumerate(queue(keys, p, stage), 1):
                 src, dst = (k, k) if role == 'control' else keys[k][:2]
                 for v, (before, after) in enumerate(zip(paths[src], paths[dst])):
@@ -93,7 +93,7 @@ def prepare(index, out, replay):
                         copyfile(before, folder / (stem + 'i.webp'))
                         stem += 'o'
                     copyfile(after, folder / (stem + '.webp'))
-    (out / 'packet.sha256').write_text(packet_hash(out))
+    (out / 'packet.sha256').write_text(packet_hash(out), encoding='utf-8')
     print(f'{len(keys)} pairs prepared. Keep the entire directory private.')
 
 
@@ -101,8 +101,8 @@ def seal(out, judged_on):
     _, wanted = load_runs()
     known_views = {}
     cache, _ = observations(wanted, known_views)
-    check((out / 'judge.sha256').read_text() == sha(ROOT / 'judge.json'), 'Prompt changed')
-    check((out / 'packet.sha256').read_text() == packet_hash(out), 'Queue or image changed')
+    check((out / 'judge.sha256').read_text(encoding='utf-8') == sha(ROOT / 'judge.json'), 'Prompt changed')
+    check((out / 'packet.sha256').read_text(encoding='utf-8') == packet_hash(out), 'Queue or image changed')
     batch = out / 'records'
     check(not batch.exists(), 'Use a fresh records directory')
     files = {f: sha(out / f) for f in FILES}
@@ -112,7 +112,7 @@ def seal(out, judged_on):
         temp = Path(stage)
         for f in FILES:
             copyfile(out / f, temp / f)
-        (temp / 'batch.json').write_text(json.dumps(meta, indent=2) + '\n')
+        (temp / 'batch.json').write_text(json.dumps(meta, indent=2) + '\n', encoding='utf-8')
         read_batch(temp, wanted, cache, known_views)
         check(cache.keys() == wanted.keys(), 'Outstanding judgments remain')
         temp.rename(batch)

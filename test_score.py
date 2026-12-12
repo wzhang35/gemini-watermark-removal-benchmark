@@ -2,8 +2,11 @@
 from collections import Counter
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -12,6 +15,11 @@ import score
 
 
 class ScoreTests(unittest.TestCase):
+    def test_offline_check_in_ascii_locale(self):
+        env = dict(os.environ, LC_ALL='C', PYTHONUTF8='0', PYTHONCOERCECLOCALE='0')
+        subprocess.run([sys.executable, '-B', 'score.py'], cwd=score.ROOT, env=env,
+                       stdout=subprocess.DEVNULL, check=True)
+
     def test_rubric(self):
         for pair, expected in [('N', 100), ('T', 50), ('F', 50), ('NS', 50),
                                ('NP', 50), ('TP', 25), ('FS', 25), ('NSP', 0)]:
@@ -31,7 +39,7 @@ class ScoreTests(unittest.TestCase):
         # The published log covers the screened prefix, not the unexamined pool.
         directory = next(base for base in (score.ROOT / 'datasets', score.ROOT / 'archive/datasets')
                          if (base / 'v1.csv').is_file())
-        log = json.loads((directory / 'sampling.json').read_text())
+        log = json.loads((directory / 'sampling.json').read_text(encoding='utf-8'))
         screened = log['screening']
         self.assertEqual([c['rank'] for c in screened], list(range(1, 101)))
         self.assertEqual(Counter(c['eligibility'] for c in screened), log['counts'])
@@ -87,7 +95,7 @@ class ScoreTests(unittest.TestCase):
             shutil.copytree(score.ROOT / 'judgments', root / 'judgments')
             _, wanted = score.load_runs()
             with patch.object(score, 'ROOT', root):
-                (root / 'judge.json').write_text('{}')
+                (root / 'judge.json').write_text('{}', encoding='utf-8')
                 with self.assertRaisesRegex(ValueError, 'Changed judge'):
                     score.observations(wanted)
 
@@ -108,7 +116,7 @@ class ScoreTests(unittest.TestCase):
             crop.write_bytes(bytes(12) + b'VP8L')
             h = score.sha(raw)
             index = root / 'index.csv'
-            index.write_text(score.as_csv([dict(sha256=h, original='source', crop='view', black='')]))
+            index.write_text(score.as_csv([dict(sha256=h, original='source', crop='view', black='')]), encoding='utf-8')
             image = MagicMock(size=(384, 384), mode='RGB', format='WEBP', info={})
             image.tobytes.return_value = b'another case'
             image.__enter__.return_value = image
@@ -122,7 +130,7 @@ class ScoreTests(unittest.TestCase):
             folder = Path(temp)
             keys = {'k': ('s', 'd', False)}
             for reply in ['1 N', '1 N\n1 N', '1 N\n2 Y', '1 SKIP\n2 N', '1 N\n2 N\n3 N']:
-                (folder / 'solo-a.txt').write_text(reply)
+                (folder / 'solo-a.txt').write_text(reply, encoding='utf-8')
                 with self.assertRaises(ValueError):
                     list(score.read_pass(folder, keys, 'solo', 'a'))
 

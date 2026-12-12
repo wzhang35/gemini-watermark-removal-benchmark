@@ -52,7 +52,7 @@ def as_csv(records):
 
 
 def load_runs():
-    spec = json.loads((ROOT / 'judge.json').read_text())
+    spec = json.loads((ROOT / 'judge.json').read_text(encoding='utf-8'))
     check(spec['id'] == 'crop-3' and spec['passes'] == list(PASSES), 'Unsupported judge')
     runs, wanted, datasets = {}, {}, {}
     for base in [ROOT, ROOT / 'archive']:
@@ -70,7 +70,7 @@ def load_runs():
             check(not folder.is_symlink(), f'Unexpected symlink: {folder}')
             if not folder.is_dir():
                 continue
-            meta = json.loads((folder / 'run.json').read_text())
+            meta = json.loads((folder / 'run.json').read_text(encoding='utf-8'))
             version, start = meta['dataset'], meta['tested_on']
             check(folder.name == meta['run_id'] == f'{start}-{version}' and folder.name not in runs,
                   f'Run identity: {folder}')
@@ -135,7 +135,7 @@ def points(solo, paired):
 
 def read_pass(folder, keys, stage, label):
     path = folder / f'{stage}-{label}.txt'
-    lines = path.read_text().splitlines()
+    lines = path.read_text(encoding='utf-8').splitlines()
     tasks = queue(keys, label, stage)
     check(len(lines) == len(tasks), f'Incomplete pass {path}')
     codes = '[NY]' if stage == 'solo' else '[NTF]S?P?'
@@ -147,7 +147,7 @@ def read_pass(folder, keys, stage, label):
 
 
 def read_batch(folder, wanted, seen, views_by_hash):
-    meta = json.loads((folder / 'batch.json').read_text())
+    meta = json.loads((folder / 'batch.json').read_text(encoding='utf-8'))
     check(meta['judge_sha256'] == sha(ROOT / 'judge.json')
           and meta['files'] == {f: sha(folder / f) for f in FILES}, f'Changed judge or evidence: {folder}')
     date.fromisoformat(meta['judged_on'])
@@ -246,16 +246,20 @@ def report(runs, cache, write, selected=None):
             averages = list(map(mean, zip(*matrix)))
             score = mean(averages)
             missing = sum(not r['key'] for r in data)
-            lines.append((-score, f'| {label} | {date_span(method)} | {score:.1f} | '
-                          f'{min(averages):.1f}–{max(averages):.1f} | {missing}/{len(data)} |'))
-            print(' ', label, f'{score:.2f}', 'passes', *(f'{m:.2f}' for m in averages), 'no detection', missing)
+            zeros = sum(not any(values) for values in matrix)
+            lines.append((-score, f'| {label} | {score:.1f} | {zeros} | {missing} |'))
+            print(' ', label, f'{score:.2f}', 'passes', *(f'{m:.2f}' for m in averages),
+                  'zero scores', zeros, 'no detection', missing)
         render(folder / 'scores.csv', as_csv(results), write)
         link = f'runs/{name}'
-        table = [f"**{meta['dataset']} · {date_span(meta)} (SGT)**", '',
-                 '| Method | Tested (SGT) | Score / 100 | Range across passes | No output / tested |',
-                 '| --- | --- | ---: | ---: | ---: |', *[line for _, line in sorted(lines)], '',
-                 f'[Run settings]({link}/run.json) · [Per-image scores]({link}/scores.csv) · '
-                 f'[Responses and output hashes]({link}/results.csv)']
+        table = []
+        if folder.parent.parent != ROOT:
+            table.extend([f"### {meta['dataset']} · {date_span(meta)}", ''])
+        table.extend(['| Method | Score / 100 ↑ | Zero-score images ↓ | No detection ↓ |',
+                      '| --- | ---: | ---: | ---: |', *[line for _, line in sorted(lines)], '',
+                      f"[Dataset {meta['dataset']}](datasets/{meta['dataset']}.csv) · "
+                      f'[Run details]({link}/run.json) · [Per-image scores]({link}/scores.csv) · '
+                      f'[Tool responses]({link}/results.csv)'])
         boards[folder.parent.parent].append('\n'.join(table))
     if selected:
         return
@@ -263,7 +267,7 @@ def report(runs, cache, write, selected=None):
         if not board:
             continue
         page = base / 'README.md'
-        body = page.read_text()
+        body = page.read_text(encoding='utf-8')
         check(body.count(BEGIN) == body.count(END) == 1 and body.index(BEGIN) < body.index(END), str(page))
         table = '\n\n'.join(board)
         render(page, body.split(BEGIN)[0] + BEGIN + '\n\n' + table + '\n\n' + END + body.split(END)[1], write)
@@ -276,7 +280,7 @@ def compare_inputs(first, second, cache):
         return {r['input_sha256']: mean(assessed(r['key'], cache)[3]) for r in items}
 
     def summary(values, keys):
-        return f'{mean(values[k] for k in keys):.2f} (n={len(keys)})' if keys else '—'
+        return f'{mean(values[k] for k in keys):.2f} (n={len(keys)})' if keys else '-'
 
     check(first.keys() & second.keys(), 'No common methods')
     for name in sorted(first.keys() & second.keys()):
@@ -291,7 +295,7 @@ def compare_repeat(runs, cache, wanted, name):
     keys = {k: wanted[k] for k, (batch, _, _) in cache.items() if batch == name}
     check(keys, 'Unknown batch')
     folder = ROOT / 'judgments' / name / 'repeat'
-    meta = json.loads((folder / 'repeat.json').read_text())
+    meta = json.loads((folder / 'repeat.json').read_text(encoding='utf-8'))
     check(meta['parent_sha256'] == sha(folder.parent / 'batch.json')
           and meta['files'] == {f: sha(folder / f) for f in FILES if f.endswith('.txt')},
           'Changed repeat or parent batch')

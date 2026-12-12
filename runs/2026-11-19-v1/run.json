@@ -38,5 +38,5 @@
       "notes": "Public web tool with default settings, one image at a time. We preloaded the four public watermark templates and blocked network requests during image processing."
     }
   ],
-  "results_sha256": "51d9d7cfb0e82f4c4fa1ddb7abddb4f9dbd13695486858d006a94bbf298e43c3"
+  "results_sha256": "e98cb731bc882967faad029fbd63a6924f1fba60481bfd0f0be345bbbb26f276"
 }
