@@ -1,0 +1,156 @@
+1 NP Small clump of mottled pixels breaks the dark surface
+2 F Thin hollow outline on green
+3 F Bright hollow sparkle on dark wall
+4 F Offset red and pale sparkle tips on orange rim
+5 N
+6 F Very faint hollow sparkle below the hand
+7 N
+8 N
+9 F Smooth pale sparkle on the metal curve
+10 F Large gray sparkle under the crust
+11 N
+12 T Fine dark outline converges at the left tip on denim
+13 N
+14 F Pale filled sparkle over trouser edge
+15 F Hairline sparkle outline on asphalt
+16 N
+17 F Thick hollow sparkle on dark trousers
+18 T Dark upper tip crossing chips on the red bag
+19 F Bright and dark outline across sunlit floor
+20 F Faint outlined sparkle on floorboards
+21 F Thin dark sparkle edges across newsprint
+22 F Fine sparkle contours alongside foam in turquoise
+23 F Mauve sparkle on reflective floor
+24 N
+25 N
+26 F White sparkle across chips and price tag
+27 N
+28 TS Lower tip between final letters and dark cuts in the white strokes
+29 F Pale sparkle spanning leg and rug
+30 T Upper point and its two bright arcs remain
+31 F Pale sparkle over floorboards
+32 T Fine striped arcs meet at left point on road
+33 N
+34 N
+35 N
+36 F Hollow sparkle across pavement joints
+37 NP Grainy dark patch below crust interrupts smooth black
+38 N
+39 T Fine striped curves at left point on road
+40 N
+41 F Dark sparkle outline across newsprint
+42 F Fine sparkle outline across vertical door trim
+43 N
+44 TP Faint upper tip on orange and brown smear at the black rim
+45 N
+46 N
+47 F Dark and bright sparkle contours in water
+48 F Speckled outline of sparkle on reflective floor
+49 F Thin gold sparkle over grass
+50 FS Filled sparkle in street plus a duplicated jaw and jacket over the background
+51 T Very faint striped right point on beige bench
+52 F Black and white hollow sparkle crossing door edge
+53 TP Thin left point on orange with brown smear above the rim
+54 F Faint light sparkle outline on beige
+55 T Grainy thin arcs converge at right tip over timestamp
+56 F Grainy outline of sparkle below glass case
+57 N
+58 T Dotted lower tip under crust
+59 F White sparkle on floorboards
+60 T Faint lower point above toes
+61 N
+62 NP Small mottled blue patch on smooth dark surface
+63 F Pale sparkle with sharply darkened upper arcs
+64 T Fine upper point across colored rug stripes
+65 F Very faint gray sparkle on dark fabric
+66 N
+67 NP Patch of grain on black below crust
+68 F Ochre sparkle outline over leg and rug
+69 F Pale sparkle on green
+70 N
+71 F Dotted outline of sparkle against deep blue
+72 T Faint curves forming lower point over foot
+73 N
+74 F Dark and light outline on ground
+75 F White sparkle on rippled water
+76 F Fine yellow-gray sparkle outline on white
+77 T Faint dotted left point on black
+78 T Two pale lower arcs meet in snow
+79 F Ochre hollow sparkle on foot
+80 F Dark and pale outline on sunlit floor
+81 F Thin sparkle outline on green
+82 T Faint dark upper tip over final letters
+83 NP Mottled brown patch on dark knee
+84 N
+85 N
+86 T Orange arcs meet above the black rim
+87 F Fine hollow sparkle across door trim
+88 F Fine pale outline on blurred grass
+89 F Filled sparkle on reflective floor
+90 T Thin lower point on patterned rug
+91 F Pale sparkle with dark upper curves on metal
+92 F Faint outline of sparkle on gray paving
+93 NP Small grainy patch immediately above the last letters
+94 F Dark hairline sparkle under hand
+95 F Hollow sparkle outline on pavement
+96 F Bright hollow sparkle on dark wall
+97 F Thin pale sparkle on green
+98 N
+99 T Striped right tip beside sea foam
+100 T Grainy arcs converge at right tip above timestamp
+101 N
+102 N
+103 N
+104 N
+105 T Fine lower point on blue ripples
+106 N
+107 NP Small mottled patch interrupts smooth dark surface
+108 T Fine striped right point on light floor
+109 F Hairline sparkle outline on asphalt
+110 F Fine pale sparkle outline over gray paving
+111 F Dark and pale sparkle outline on blue ripples
+112 T Grainy right tip above timestamp
+113 T Very thin lower tip under speech bubble
+114 F Pale sparkle with dark outline on metal
+115 F White sparkle on curved metal edge
+116 N
+117 N
+118 N
+119 F Faint sparkle outline in grass
+120 T Faint pale upper tip on beige ground
+121 N
+122 TS Lower point between letters and dark cuts in final white strokes
+123 T Very faint right tip beneath hand
+124 F Fine dark sparkle outline alongside foam
+125 F Dark sparkle outline across chip bag and shelf
+126 T Faint lower tip beneath speech bubble
+127 N
+128 F Thin pale sparkle outline on beige
+129 N
+130 N
+131 T Fine lower tip over floral rug
+132 T Dark upper point on red snack bag
+133 F Faint white hollow sparkle on beige
+134 F Ochre outline across leg and rug
+135 T Bright arcs meet at upper tip on black
+136 T Fine dark left tip over denim
+137 F Fine striped sparkle outline across colored rug
+138 T Thin dark left tip over denim
+139 F Bright hollow sparkle on dark trousers
+140 FP White sparkle in street and new black star-shaped patch higher on the left
+141 T Fine upper point on patterned carpet
+142 F Dark sparkle on black beneath crust
+143 T Striped upper and lower tips over leg and rug
+144 N
+145 N
+146 F Fine sparkle outline on road beside red shirt
+147 F Dark and ochre sparkle outline across newsprint
+148 N
+149 F Faint charcoal sparkle on black
+150 N
+151 T Very faint dotted left tip against black
+152 F Fine dark sparkle on patterned rug
+153 N
+154 F Thin dark and light sparkle on wet street
+155 N
+156 F White sparkle on off-white ground

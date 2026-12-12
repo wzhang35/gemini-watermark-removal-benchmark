@@ -1,0 +1,156 @@
+1 Y Dotted dark four-point outline crossing the yellow chips on the red bag
+2 Y White and black hollow sparkle straddling the shower frame
+3 N
+4 N
+5 N
+6 N
+7 N
+8 N
+9 Y Fine golden hollow star on pale grass
+10 N
+11 Y Faint pale four-tipped contour on blurred grass
+12 Y Translucent gray four-point silhouette across white lettering
+13 Y Bright white star on blue-purple pavement with another inverted star above
+14 Y Light filled four-tip shape edged in black on gray metal
+15 Y Silver rimmed hollow star over dark trousers
+16 N
+17 N
+18 N
+19 Y Thin stippled four-point outline on turquoise water
+20 Y Pale four-point outline on soft green grass
+21 N
+22 N
+23 Y Bright hollow star on dark brown background
+24 N
+25 N
+26 Y Very faint pale star rim on beige surface
+27 N
+28 N
+29 Y White filled four-point star on gray floor
+30 N
+31 Y Thin dark four-tip outline across blurred gray bands
+32 Y White and dark hollow sparkle on sunlit ground
+33 Y Faint orange contour with top and lateral tips above black trim
+34 N
+35 N
+36 N
+37 N
+38 N
+39 Y Thin brown star rim crossing newspaper print
+40 Y Fine orange four-tip outline on blue water
+41 N
+42 N
+43 Y Pale and dark four-point outline on wet pavement
+44 N
+45 N
+46 Y Stippled but continuous four-point rim on gray floor
+47 Y Large thin outlined four-tip sparkle across pavement seams
+48 N
+49 Y White filled star on gray flooring
+50 N
+51 N
+52 Y Fine light and dark four-tip rim on brown pavement
+53 Y Gold-edged star silhouette on brown newsprint
+54 N
+55 N
+56 Y Pale yellow four-point rim on cream surface
+57 N
+58 Y Thin four-point outline crossing dark shower trim
+59 N
+60 Y White hollow four-tip star on green field
+61 N
+62 N
+63 N
+64 N
+65 N
+66 N
+67 N
+68 Y Thin dark star outline crossing blue and orange carpet
+69 Y Red and pale four-tip rim at orange and black panel boundary
+70 Y Faint filled mauve star on gray tile
+71 N
+72 N
+73 N
+74 N
+75 Y Fine golden four-tip outline straddling leg and carpet
+76 N
+77 Y Silver top and two side tips joined by curved edges on black
+78 N
+79 N
+80 Y Dark inverted side and bottom tips below crust against black
+81 N
+82 N
+83 Y Blue and white four-point rim over water
+84 N
+85 Y Very pale star rim with top left and bottom tips on cream
+86 N
+87 Y Hollow black and silver four-point outline over pavement
+88 N
+89 N
+90 Y Thin stippled four-tip outline on gray flooring
+91 N
+92 N
+93 Y Delicate gold four-point outline on gray boards
+94 Y Black and silver hollow four-point star on gray floor
+95 Y Dark blue and white sparkle rim on rippled water
+96 N
+97 N
+98 N
+99 Y Bright white star on wet blue pavement
+100 N
+101 Y Muted gray filled four-point star on metal surface
+102 Y Light gold four-tip outline across foot
+103 N
+104 Y Pale thin four-point outline on green
+105 N
+106 N
+107 Y Fine curved star outline crossing door frame
+108 Y Large gray four-point silhouette on black below crust
+109 Y Thin white hollow star on dark brown wall
+110 N
+111 Y White four-tip silhouette across leg and carpet
+112 N
+113 N
+114 Y White filled four-point star across chip bag and price tag
+115 Y Thin golden four-tip outline across leg and rug
+116 Y White four-point silhouette with black shadow on metal
+117 Y Faint silver and dark four-point contour against blue-black
+118 N
+119 N
+120 Y Fine golden four-point contour across newspaper print
+121 Y Bright filled four-tip star across jeans and white floor
+122 N
+123 N
+124 N
+125 N
+126 N
+127 N
+128 N
+129 Y Light hollow four-point star on green
+130 N
+131 N
+132 Y White four-tip sparkle over blue water
+133 N
+134 N
+135 N
+136 N
+137 Y Bright filled four-tip star on weathered metal
+138 Y Bright top and side tips connected by curved edges on black
+139 Y Silver hollow star over dark blue pants
+140 N
+141 N
+142 Y White filled four-tip sparkle on green
+143 N
+144 Y Bright four-point silhouette on cream background
+145 N
+146 N
+147 Y Translucent gray star spanning white letters against black
+148 Y Thin pale gold star outline across leg and carpet
+149 N
+150 Y Faint dark four-tip contour with silver edge on blue-black
+151 N
+152 Y Faint gray filled star on black ground
+153 Y Bright filled star on weathered silver metal
+154 N
+155 N
+156 Y White four-tip sparkle over gray floor

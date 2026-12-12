@@ -1,0 +1,156 @@
+1 N
+2 N
+3 N
+4 Y Pale pink four-point silhouette on gray floor
+5 Y Thin striped star contour in turquoise surf
+6 N
+7 N
+8 N
+9 N
+10 Y Dark hollow star with bright lower edge on pavement
+11 N
+12 Y Hollow star with bright and dark edges on brown pavement
+13 Y Faint four-point outline on nearly black background
+14 Y Thin hollow star crossing gray pavement seams
+15 N
+16 Y Hollow four-point outline on dark ground
+17 N
+18 N
+19 N
+20 N
+21 N
+22 Y Striped star contour spanning leg and beige rug
+23 N
+24 N
+25 Y Peach four-point outline over foot
+26 N
+27 N
+28 Y Pale hollow star on beige surface
+29 Y Filled white four-point star on ivory background
+30 N
+31 Y Narrow star outline across brown vertical frame
+32 N
+33 Y Bright outlined star over dark trousers
+34 N
+35 Y Large gray star on black under crust
+36 Y Hollow star with blue and pale edges in water
+37 N
+38 N
+39 Y Bright top and two side tips joined by curves on dark velvet
+40 N
+41 N
+42 N
+43 N
+44 N
+45 N
+46 N
+47 Y Pale filled star on gray floor
+48 N
+49 N
+50 N
+51 Y Light and dark hollow star in rippled water
+52 N
+53 N
+54 N
+55 Y Faint orange star outline above black edge
+56 N
+57 Y Red and light four-point contour over orange panel
+58 Y Solid pale star on gray floor
+59 N
+60 N
+61 Y Speckled hollow star on wet street
+62 Y Fine striped four-point contour over grass
+63 Y Dim filled four-point star on black ground
+64 Y White star with dark upper edge on metal
+65 Y Filled pale star across leg and rug
+66 N
+67 N
+68 N
+69 N
+70 N
+71 Y Bright upper and lateral tips joined over dark fabric
+72 N
+73 N
+74 Y Thin light hollow star on green background
+75 N
+76 N
+77 N
+78 Y Light four-point star over blue water
+79 N
+80 N
+81 N
+82 N
+83 Y Dim four-point contour on near-black background
+84 Y Fine striped star outline at leg and rug boundary
+85 N
+86 Y Light filled star over chips and shelf
+87 N
+88 Y Bright hollow star on dark brown background
+89 Y Faint pale star contour on beige surface
+90 N
+91 Y Striped four-point outline at pavement color boundary
+92 Y White four-point mark on gray flooring
+93 Y Light filled star over denim and floor
+94 N
+95 Y Narrow star outline on dark green
+96 Y White and black star contour crossing vertical frame
+97 Y Fine striped hollow star on gray floor
+98 N
+99 N
+100 N
+101 N
+102 N
+103 Y Striped star contour on rug and leg
+104 Y Thin brown four-point contour across newsprint
+105 N
+106 N
+107 N
+108 N
+109 N
+110 N
+111 N
+112 Y White hollow star against dark wall
+113 Y Bright hollow star at edge of dark trousers
+114 Y Filled white star on curved gray metal
+115 Y Filled pale gray star on metal rim
+116 N
+117 N
+118 N
+119 Y Striped star contour in turquoise foam
+120 N
+121 N
+122 N
+123 N
+124 N
+125 Y Fine pale four-point outline against blurred grass
+126 N
+127 N
+128 Y Dark striped star outline over gray floor
+129 Y Solid pale star against green background
+130 N
+131 Y Gold hollow four-point star over grass
+132 N
+133 N
+134 Y Fine star outline across red snack bag and shelf
+135 Y Ochre four-point contour on newspaper
+136 N
+137 N
+138 Y White star with dark edging on bent sheet metal
+139 Y Brown four-point contour on newspaper
+140 Y White four-point star on wet street
+141 N
+142 Y Dark striped star contour on gray tile
+143 Y Thin light and dark star outline on pavement
+144 N
+145 N
+146 Y Fine striped star contour across brown vertical frame
+147 N
+148 Y White lower and black upper star silhouettes over street
+149 N
+150 N
+151 N
+152 N
+153 Y Dim filled four-point shape on beige surface
+154 N
+155 Y Pale hollow star on beige surface
+156 Y Bright thin star outline on green background

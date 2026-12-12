@@ -1,0 +1,156 @@
+1 N
+2 Y very dim gray four-point silhouette on black floor
+3 N
+4 Y blue and white four-point outline across water
+5 N
+6 N
+7 Y bright four-point silhouette edged in black on rail
+8 N
+9 N
+10 Y orange four-point outline across foot
+11 N
+12 Y white four-point silhouette on water
+13 Y thin gold four-point outline on newspaper
+14 N
+15 N
+16 N
+17 N
+18 N
+19 Y speckled four-point outline on gray floor
+20 N
+21 N
+22 N
+23 N
+24 Y white four-point silhouette on metal
+25 N
+26 N
+27 N
+28 N
+29 Y dark and pale star outline on ground
+30 Y faint white four-point outline over grass
+31 Y very dim gray star over black fabric
+32 N
+33 N
+34 Y gold four-point outline across newsprint
+35 N
+36 Y fine four-point outline on pavement
+37 N
+38 N
+39 N
+40 N
+41 N
+42 N
+43 N
+44 Y white four-point outline over dark background
+45 Y gold and gray four-point outline across shin and rug
+46 Y white star and inverted dark star over wet pavement
+47 N
+48 N
+49 Y white four-point silhouette on gray floor
+50 N
+51 N
+52 N
+53 Y black and white star outline on dark ground
+54 N
+55 N
+56 N
+57 Y thin four-point outline crossing vertical door frame
+58 Y faint white four-point outline on cream floor
+59 N
+60 N
+61 N
+62 N
+63 Y white and blue four-point outline on pool
+64 N
+65 Y dark and light four-point outline on tiled floor
+66 N
+67 Y black four-point outline on chip bag
+68 N
+69 Y bright silver star outline over dark trouser leg
+70 N
+71 Y white four-point silhouette on green background
+72 N
+73 N
+74 Y large gray four-point star below crust
+75 N
+76 N
+77 Y dark four-point outline with pale upper arc on blue black
+78 N
+79 Y pale gray four-point silhouette on weathered metal
+80 Y thin star outline with bright lower curve on asphalt
+81 N
+82 Y fine blue and purple star outline on wet street
+83 N
+84 N
+85 Y pale four-point outline over brown door frame
+86 N
+87 N
+88 N
+89 N
+90 Y thin blue four-point outline in turquoise sea
+91 Y very pale star silhouette on cream floor
+92 Y white outline of star on dark wall
+93 Y fine four-point outline on asphalt
+94 Y black star with pale upper edge on dark blue
+95 N
+96 Y white and dark four-point outline against green
+97 N
+98 N
+99 Y pale four-point outline over grass
+100 Y fine blue star outline on blue sleeve
+101 N
+102 Y faint light star outline on beige floor
+103 N
+104 N
+105 N
+106 Y dim black star with long lower tip below crust
+107 Y fine gold four-point outline across leg and carpet
+108 N
+109 N
+110 N
+111 Y fine blue four-point outline across surf
+112 Y gold star outline on newspaper
+113 Y gold star outline on light grass
+114 Y solid white four-point star on wet street
+115 Y translucent four-point star spanning leg and carpet
+116 Y large four-point outline on gray paving
+117 N
+118 N
+119 Y white four-point silhouette on off-white floor
+120 Y white four-point outline over green cartoon background
+121 N
+122 Y translucent white star on gray floor
+123 Y white four-point silhouette on chip bag
+124 N
+125 N
+126 N
+127 N
+128 Y thin white star outline against green
+129 Y dark and white four-point outline on tiled floor
+130 Y gray speckled four-point outline beneath stairs
+131 Y pale pink four-point silhouette on gray floor
+132 Y white star edged in black on metal
+133 Y thin gold star outline over shin and rug
+134 Y red and pale four-point outline on orange bodywork
+135 N
+136 Y white four-point silhouette on gray floor
+137 Y white star over denim and pale floor
+138 N
+139 Y faint orange star outline at edge of car panel
+140 N
+141 N
+142 Y pale gold four-point outline against cream
+143 N
+144 Y white and brown star outline across door frame
+145 N
+146 Y bright white star on metal rim
+147 Y fine four-point outline on blue sleeve
+148 N
+149 N
+150 Y fine gold four-point outline over gray floor
+151 N
+152 Y faint white four-point outline on snowy surface
+153 N
+154 N
+155 N
+156 Y silver four-point outline on dark trouser leg

@@ -1,0 +1,729 @@
+{
+  "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets",
+  "revision": "e1ae20e69bdbfd8091d55dfa92aea052cda71712",
+  "license": "CC BY 4.0 as declared by the dataset publisher",
+  "samplingUnit": "One image file path, not a prompt row or deduplicated underlying image.",
+  "directory": "nano-banana-pro/images/",
+  "fileExtensions": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".webp"
+  ],
+  "pathCount": 37133,
+  "priorScreenedPathsExcluded": 422,
+  "remainingPaths": 36711,
+  "historicFileHashesChecked": 775,
+  "seed": "gemclean-public-holdout-v1-20261119",
+  "order": "Ascending SHA-256 of the UTF-8 string seed + \":\" + sourcePath, after excluding known prior screened paths.",
+  "screenedThroughRank": 100,
+  "counts": {
+    "watermark_unclear": 6,
+    "visible_bottom_right_gemini": 40,
+    "no_confirmed_visible_gemini": 45,
+    "other_mark_not_gemini": 3,
+    "unretrieved": 6
+  },
+  "screening": [
+    {
+      "rank": 1,
+      "sourcePath": "nano-banana-pro/images/2/NB_12842_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_12842_2.jpg",
+      "eligibility": "watermark_unclear",
+      "sha256": "1642de610377346ff54d59b30621ac585f7154125371b68ff2b86fd59fec8767"
+    },
+    {
+      "rank": 2,
+      "sourcePath": "nano-banana-pro/images/1/NB_06038_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06038_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "305afb495f77d5f3498c6b5dc0e013f29c82bd4828faf871e65b33c3121ee4fb"
+    },
+    {
+      "rank": 3,
+      "sourcePath": "nano-banana-pro/images/1/NB_07362_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_07362_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "c80752d1f9dc14d59d3df2101256373a6bf91eed8646843b877dafc0a80cd24e"
+    },
+    {
+      "rank": 4,
+      "sourcePath": "nano-banana-pro/images/1/NB_07856_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_07856_2.jpg",
+      "eligibility": "other_mark_not_gemini",
+      "sha256": "6b09fd3f34273a0ce566cfb91eb150eb97aff0361b6ec4e11549c791a81aca9e"
+    },
+    {
+      "rank": 5,
+      "sourcePath": "nano-banana-pro/images/3/NB_18661_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_18661_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "c0f827ee7d4c7ddedcdb877248b5bf650a373dabba102638084c7232991dd1ec"
+    },
+    {
+      "rank": 6,
+      "sourcePath": "nano-banana-pro/images/0/NB_04370_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04370_1.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "7145dec986a9213c5517e9e7f0c39354904c8a14093e3532ef4f8c79cf3a3448"
+    },
+    {
+      "rank": 7,
+      "sourcePath": "nano-banana-pro/images/1/NB_07675_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_07675_2.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "4c818841f952488c3dc27e49f61968feb76260ceb1d9e64aeedf7a5d5287a128"
+    },
+    {
+      "rank": 8,
+      "sourcePath": "nano-banana-pro/images/2/NB_12272_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_12272_1.jpg",
+      "eligibility": "watermark_unclear",
+      "sha256": "3b861c59de1e279d8b37aefdcf7fd925add74905dd2eb7fc3eb5576ce846e239"
+    },
+    {
+      "rank": 9,
+      "sourcePath": "nano-banana-pro/images/4/NB_21170_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_21170_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "fff73cf2ef642afe6dc8e8bb333aad64c3a6610a2698c9029b9fab13daf578ce"
+    },
+    {
+      "rank": 10,
+      "sourcePath": "nano-banana-pro/images/2/NB_10596_3.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_10596_3.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "2b479faeb658fff9cef1cb79632e326302a0f195e0c30d2ccf3784f625716f98"
+    },
+    {
+      "rank": 11,
+      "sourcePath": "nano-banana-pro/images/2/NB_10777_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_10777_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "827aae6debe14c8e4eae38c1e000338e52482f3ee68f5594f45a17230db96d13"
+    },
+    {
+      "rank": 12,
+      "sourcePath": "nano-banana-pro/images/2/NB_13497_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_13497_2.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "8d3e1f49d70498df4f495fe81f4f196deea34b89bf37107e7201922ed2ec8215"
+    },
+    {
+      "rank": 13,
+      "sourcePath": "nano-banana-pro/images/2/NB_14709_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_14709_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "a93896d209b708b9253982841e16e6d082239c84c283ac6d5e3018b95266c525"
+    },
+    {
+      "rank": 14,
+      "sourcePath": "nano-banana-pro/images/3/NB_19037_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_19037_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "8436a3be38b85735c5bbfb071d9162a9a36d4708f82b02b51fe1eda3c49de55d"
+    },
+    {
+      "rank": 15,
+      "sourcePath": "nano-banana-pro/images/0/NB_02005_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02005_2.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "f673d75d726b7e5f60561ec75334f376d6e0457f3ff09d5b79ae6588e1ffc246"
+    },
+    {
+      "rank": 16,
+      "sourcePath": "nano-banana-pro/images/0/NB_00549_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_00549_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "a0cf57e71875daf1a0f9223cc08a439de085dea3c80ede9773da8167a1cea12d"
+    },
+    {
+      "rank": 17,
+      "sourcePath": "nano-banana-pro/images/1/NB_06059_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06059_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "bca716c9ad33f8f7b637e75861235784e00d25fd8258327d11ba3fade890d995"
+    },
+    {
+      "rank": 18,
+      "sourcePath": "nano-banana-pro/images/2/NB_10484_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_10484_2.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "57aac99f5ce02825e48234ed7ef49d62e9c53b5b11d8b9d60488cac09c842c0f"
+    },
+    {
+      "rank": 19,
+      "sourcePath": "nano-banana-pro/images/2/NB_14723_0.webp",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_14723_0.webp",
+      "eligibility": "other_mark_not_gemini",
+      "sha256": "bbbe5a4f6810ab6700d299535ad027c7543ccafc2a61e655d37951f6dc71e8ab"
+    },
+    {
+      "rank": 20,
+      "sourcePath": "nano-banana-pro/images/1/NB_07733_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_07733_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "987bb62573e0c9e0cc72c884a4569e45cedeaa1b6af6ad040951a762b56d6ba1"
+    },
+    {
+      "rank": 21,
+      "sourcePath": "nano-banana-pro/images/4/NB_23443_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_23443_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "127fa5141873d130c93d997b26451c29581ee5d1cb8499350af1be32786d5e86"
+    },
+    {
+      "rank": 22,
+      "sourcePath": "nano-banana-pro/images/5/NB_25515_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_25515_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "b7c8a953e1e5c2b9c3023ec98d888cf4a02a8e97188d33a9013828009e9d7ae5"
+    },
+    {
+      "rank": 23,
+      "sourcePath": "nano-banana-pro/images/0/NB_01326_3.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_01326_3.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "d0e39eeeabbb382c256b2e22dfb86cf37bab9db18be2c462746b14a42e93a67d"
+    },
+    {
+      "rank": 24,
+      "sourcePath": "nano-banana-pro/images/2/NB_13791_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_13791_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "791435a43295007533894213a5d7da826f509f80542b7d86d9bc51019aff3ab0"
+    },
+    {
+      "rank": 25,
+      "sourcePath": "nano-banana-pro/images/5/NB_25504_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_25504_0.jpg",
+      "eligibility": "watermark_unclear",
+      "sha256": "9c766469c39f96af9f3d2fdc31b6b09b9a7a0d556602cec732a21d962ff1603a"
+    },
+    {
+      "rank": 26,
+      "sourcePath": "nano-banana-pro/images/5/NB_25683_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_25683_0.jpg",
+      "eligibility": "watermark_unclear",
+      "sha256": "b7c327c23913eb34812ee34bbb177b7ed8cd69350759812582ddb77a3e2a8061"
+    },
+    {
+      "rank": 27,
+      "sourcePath": "nano-banana-pro/images/1/NB_05373_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05373_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "85a857496a6761cdc97d038d70b61b24cc843a58dc1dcd4057c80d602cf82372"
+    },
+    {
+      "rank": 28,
+      "sourcePath": "nano-banana-pro/images/2/NB_11350_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_11350_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "5c8d846cdf3f22a1b795760111eea31030a8b99ed9907c97321e217309a3dfe1"
+    },
+    {
+      "rank": 29,
+      "sourcePath": "nano-banana-pro/images/0/NB_03137_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_03137_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "d651090f740372dcca31be41665a9b067a5ccaa152fa3f4a3a00c8f0989f6775"
+    },
+    {
+      "rank": 30,
+      "sourcePath": "nano-banana-pro/images/1/NB_05409_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05409_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "cf654c74b3b79b28f6dd53093c3633e98e9440147ca40a26b55c9a853641a8bb"
+    },
+    {
+      "rank": 31,
+      "sourcePath": "nano-banana-pro/images/0/NB_01451_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_01451_2.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "357ffef510139563fbfbe6143c534b544fd2e75614ab93dfceed05038c464f10"
+    },
+    {
+      "rank": 32,
+      "sourcePath": "nano-banana-pro/images/2/NB_14247_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_14247_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "18afd201c5b544e0e25390420d363a503e8f000a7cdb297c8fe7ed59f13be590"
+    },
+    {
+      "rank": 33,
+      "sourcePath": "nano-banana-pro/images/0/NB_04549_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04549_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "b5c1c7fe93eae51eb53d9c1407f58d88c28b50b4c16bb1e50ca0a70265a66f24"
+    },
+    {
+      "rank": 34,
+      "sourcePath": "nano-banana-pro/images/0/NB_03856_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_03856_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "94329a716cc08c241c2bface5f520138bda12649f9ca6a4c2547fc1f528c8c7b"
+    },
+    {
+      "rank": 35,
+      "sourcePath": "nano-banana-pro/images/0/NB_02563_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02563_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "64a049b6d17d0816baddf606e57c5052a75911da261f4896fc79b3fdebc80259"
+    },
+    {
+      "rank": 36,
+      "sourcePath": "nano-banana-pro/images/0/NB_04046_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04046_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "1defd89f66fd8190bbacd2c13fef899ecddc5061e7e21277c13c084dc95ade18"
+    },
+    {
+      "rank": 37,
+      "sourcePath": "nano-banana-pro/images/4/NB_24757_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_24757_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "8d0c8c870032bd676c7a8f74ee67d8b03e55d8672b5f4e89f3ec9b8f90226bf1"
+    },
+    {
+      "rank": 38,
+      "sourcePath": "nano-banana-pro/images/4/NB_20088_0.jpeg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_20088_0.jpeg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "217e6937827198c7b6fa93461145f7612abe28290203e591776eb7e92e140da3"
+    },
+    {
+      "rank": 39,
+      "sourcePath": "nano-banana-pro/images/5/NB_26416_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_26416_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "ab0b4851bf46686294ffc6447f4414fbcb7dbf00fc928f3ad723c81b8b138dd6"
+    },
+    {
+      "rank": 40,
+      "sourcePath": "nano-banana-pro/images/2/NB_10846_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_10846_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "b139ec86748230050d325c02432eb59254d40735ab94e39bdba2b645b436848d"
+    },
+    {
+      "rank": 41,
+      "sourcePath": "nano-banana-pro/images/0/NB_02943_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02943_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "b12687b28a2ca2aaaf44cd82dee94bf4c4723a75a378b324974349d3d93240c5"
+    },
+    {
+      "rank": 42,
+      "sourcePath": "nano-banana-pro/images/3/NB_15507_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_15507_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "68c16a8b3de92d3da1c1ff7694e2f7390b14f6b0ae65d3e78720c63bb0d6fdc4"
+    },
+    {
+      "rank": 43,
+      "sourcePath": "nano-banana-pro/images/1/NB_07096_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_07096_1.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "ef2b33b61fdffa615ac92a7b2671532336c48bbac796a7d3fe710b413edfcb96"
+    },
+    {
+      "rank": 44,
+      "sourcePath": "nano-banana-pro/images/1/NB_09224_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_09224_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "1707a7a0b7ffe3782976d9106dfa89a3d2680b505340a3c732722291c489af8e"
+    },
+    {
+      "rank": 45,
+      "sourcePath": "nano-banana-pro/images/4/NB_22816_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_22816_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "97af2f7b501999a2240b0bfab730e75fc0bb2546585b49331ecb3796b67b069c"
+    },
+    {
+      "rank": 46,
+      "sourcePath": "nano-banana-pro/images/0/NB_04457_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04457_1.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "a5dacf048c67f18c0de64e8a73fac2176feb34dba9686746dd369e756870289e"
+    },
+    {
+      "rank": 47,
+      "sourcePath": "nano-banana-pro/images/0/NB_02851_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02851_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "7af8a689a32d1c30a436f70eac04379aefb820c3fd807dc18e990b9ad5d8048a"
+    },
+    {
+      "rank": 48,
+      "sourcePath": "nano-banana-pro/images/2/NB_10234_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_10234_2.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "eb1b6d0ce16cee8c729eb9688011ef3a3591109e08c7ec8c3e2c84110499d5d2"
+    },
+    {
+      "rank": 49,
+      "sourcePath": "nano-banana-pro/images/1/NB_07463_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_07463_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "914a6e04015b149408ec434894f74567b08979a77c5081e4e9481ecb6cfeeb84"
+    },
+    {
+      "rank": 50,
+      "sourcePath": "nano-banana-pro/images/2/NB_11943_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_11943_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "63e8331928eb8b91857b425319f36c408f71b0e10936ab78040eeac92d9937fc"
+    },
+    {
+      "rank": 51,
+      "sourcePath": "nano-banana-pro/images/1/NB_08699_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_08699_1.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "7541f9cb9ac7e485d7bf68f40cd798099357c14227bb3d383a23e84d7644d74a"
+    },
+    {
+      "rank": 52,
+      "sourcePath": "nano-banana-pro/images/5/NB_28121_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_28121_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "4706e2a98ede6a4857b0e811fe15ccc7bdd19b480104704e358322262351b7cd"
+    },
+    {
+      "rank": 53,
+      "sourcePath": "nano-banana-pro/images/0/NB_04771_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04771_2.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "7d1708acc8cee5c89f32c801cbe25a3a6cf05b060896c94bcf68633eaec9efc2"
+    },
+    {
+      "rank": 54,
+      "sourcePath": "nano-banana-pro/images/1/NB_08631_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_08631_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "8e9bb9b547da573706461d0422c43e1faecd15417255702c0440b31bfb61d947"
+    },
+    {
+      "rank": 55,
+      "sourcePath": "nano-banana-pro/images/2/NB_14752_0.webp",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_14752_0.webp",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "85b4fcd64d53483891c22d20fd5590a0c1a059346019176f2f8bbb43fa30a0af"
+    },
+    {
+      "rank": 56,
+      "sourcePath": "nano-banana-pro/images/4/NB_20362_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_20362_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "4a05bb56794c8d75704524de8df7ec42ea0039ec780680931b9a8a54e9861d93"
+    },
+    {
+      "rank": 57,
+      "sourcePath": "nano-banana-pro/images/3/NB_17935_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_17935_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "4f47aa7767a6f3a69126e170cf10530664823c8dfea485b2559f7adc957d7bc8"
+    },
+    {
+      "rank": 58,
+      "sourcePath": "nano-banana-pro/images/3/NB_15775_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_15775_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "d4e5c1fe4b85f788ec612c4532bbaf9e8531be0d85ae093eba3c55e26067d17f"
+    },
+    {
+      "rank": 59,
+      "sourcePath": "nano-banana-pro/images/3/NB_16567_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_16567_0.jpg",
+      "eligibility": "watermark_unclear",
+      "sha256": "6cadf4536b4619e75c207e0167d95f3ab70af01f6855f358f9903a6a8ccf1f20"
+    },
+    {
+      "rank": 60,
+      "sourcePath": "nano-banana-pro/images/2/NB_13843_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_13843_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "05f7d9be3db0ed876bd1caf3e688651c86ae5ffa127723bed074b424483d70bc"
+    },
+    {
+      "rank": 61,
+      "sourcePath": "nano-banana-pro/images/0/NB_02530_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02530_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "006b5d9efe82e3a1739ba9f0bad57004455a25adddfd48babd2ca18713821f42"
+    },
+    {
+      "rank": 62,
+      "sourcePath": "nano-banana-pro/images/2/NB_13341_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_13341_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "ebf166b9d1684e011922b77ea08c5d892012a8c99d4015d906ad461febfff5e2"
+    },
+    {
+      "rank": 63,
+      "sourcePath": "nano-banana-pro/images/4/NB_23553_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_23553_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "0c19a8280c18936f504b9417965edfad9b55508f3d074247abbbd4945e478ab7"
+    },
+    {
+      "rank": 64,
+      "sourcePath": "nano-banana-pro/images/5/NB_28173_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_28173_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "d477df3aa438c23d017b8b1af4eb261c877b6b263d5b1f80322e4f96a6c521c7"
+    },
+    {
+      "rank": 65,
+      "sourcePath": "nano-banana-pro/images/5/NB_26831_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_26831_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "5511d445e937413ffa9157fca32c20dd26f95b2fc975db0e771f86dd491ed613"
+    },
+    {
+      "rank": 66,
+      "sourcePath": "nano-banana-pro/images/0/NB_02422_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02422_1.jpg",
+      "eligibility": "other_mark_not_gemini",
+      "sha256": "73cd8c335d4d8f872410763e8f602c81421a0ed0c174cef286e3a99ed74cadd8"
+    },
+    {
+      "rank": 67,
+      "sourcePath": "nano-banana-pro/images/1/NB_09950_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_09950_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "d28233fc6bf906afca65029284327663b43acccbb6cffde32019b2e98f38ce79"
+    },
+    {
+      "rank": 68,
+      "sourcePath": "nano-banana-pro/images/2/NB_12483_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_12483_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "e3bbd934017f06b7907932879cec3364e5ebd2e118e4a6b838700fa1b269a104"
+    },
+    {
+      "rank": 69,
+      "sourcePath": "nano-banana-pro/images/4/NB_24152_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_24152_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "fa6184be0b82e8fa79340accfff571786c1d34d52b206a83a0b96e9d3d0b61d1"
+    },
+    {
+      "rank": 70,
+      "sourcePath": "nano-banana-pro/images/3/NB_18025_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_18025_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "00e6d9f4118b3e94fa4cdbb9763ad7193dfb7d27150054eda84c0ab8952f5e36"
+    },
+    {
+      "rank": 71,
+      "sourcePath": "nano-banana-pro/images/0/NB_02489_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02489_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "a1742435fe1d88e037476a6eea492362b3d7ef00904512fe4f8770872b4b42a2"
+    },
+    {
+      "rank": 72,
+      "sourcePath": "nano-banana-pro/images/0/NB_02154_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02154_2.jpg",
+      "eligibility": "watermark_unclear",
+      "sha256": "140aacfdc31859be9e01c6a242b72a5ca1cf6d9445d12a20c50835345878de4e"
+    },
+    {
+      "rank": 73,
+      "sourcePath": "nano-banana-pro/images/4/NB_22846_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_22846_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "97b3f44a8c78d4b142050f1baab448dfae36da7c3c1c9af5aad32ad5d796a20e"
+    },
+    {
+      "rank": 74,
+      "sourcePath": "nano-banana-pro/images/0/NB_01764_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_01764_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "ba01a1198d5a5d08d582ffd8bf2eeb829d618a156dd9d15138f1c67f4b1734ac"
+    },
+    {
+      "rank": 75,
+      "sourcePath": "nano-banana-pro/images/5/NB_25096_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_25096_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "eb9a686bccdba5c4e15b9afc9a9295346b0dad3c0b9be75020917f18cdfcd35d"
+    },
+    {
+      "rank": 76,
+      "sourcePath": "nano-banana-pro/images/5/NB_28139_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/5/NB_28139_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "31515b22df5ff5784d615003c5b082f0628264de73b2f6a4af02a68ce61b3554"
+    },
+    {
+      "rank": 77,
+      "sourcePath": "nano-banana-pro/images/0/NB_04718_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04718_0.jpg",
+      "eligibility": "unretrieved",
+      "sha256": null
+    },
+    {
+      "rank": 78,
+      "sourcePath": "nano-banana-pro/images/1/NB_05464_2.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05464_2.jpg",
+      "eligibility": "unretrieved",
+      "sha256": null
+    },
+    {
+      "rank": 79,
+      "sourcePath": "nano-banana-pro/images/3/NB_19492_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_19492_0.jpg",
+      "eligibility": "unretrieved",
+      "sha256": null
+    },
+    {
+      "rank": 80,
+      "sourcePath": "nano-banana-pro/images/1/NB_05862_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05862_0.jpg",
+      "eligibility": "unretrieved",
+      "sha256": null
+    },
+    {
+      "rank": 81,
+      "sourcePath": "nano-banana-pro/images/1/NB_08902_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_08902_0.jpg",
+      "eligibility": "unretrieved",
+      "sha256": null
+    },
+    {
+      "rank": 82,
+      "sourcePath": "nano-banana-pro/images/0/NB_03350_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_03350_0.jpg",
+      "eligibility": "unretrieved",
+      "sha256": null
+    },
+    {
+      "rank": 83,
+      "sourcePath": "nano-banana-pro/images/4/NB_20732_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_20732_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "7206b9b82df4e1973f072495e54f704ffa3e316da0f7aa039bb12fe96189d24e"
+    },
+    {
+      "rank": 84,
+      "sourcePath": "nano-banana-pro/images/1/NB_06617_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06617_1.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "60315daa6599fabafb08b6ab0234b239746e1a321b280f19b876b715d96b104a"
+    },
+    {
+      "rank": 85,
+      "sourcePath": "nano-banana-pro/images/1/NB_06518_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06518_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "6e1151a354a784c0a03411c837360081483b71998ce1eb9c8445fd4a091db62c"
+    },
+    {
+      "rank": 86,
+      "sourcePath": "nano-banana-pro/images/1/NB_05833_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05833_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "7f2fee7adf733d26569d81313464b8d7fa89d1f07adbf45b93ead4cbca3da5bb"
+    },
+    {
+      "rank": 87,
+      "sourcePath": "nano-banana-pro/images/1/NB_07181_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_07181_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "362924d5b8022c9961c1ad979b1182df6952b40eae0f9a92b0a0de016f904892"
+    },
+    {
+      "rank": 88,
+      "sourcePath": "nano-banana-pro/images/0/NB_03430_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_03430_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "1da4a254e8346002d46d5c2a48956c6d8ed2413625251cf8678480d3e52bb84e"
+    },
+    {
+      "rank": 89,
+      "sourcePath": "nano-banana-pro/images/0/NB_02202_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02202_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "20f2dc4fc2ddd6b27dc9e3a45ef39851f1b964df7263ca9a080bf3735a7a51e8"
+    },
+    {
+      "rank": 90,
+      "sourcePath": "nano-banana-pro/images/3/NB_19993_0.jpeg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_19993_0.jpeg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "da7353846a68c7f3dbe477aaf7eee48778ecd769cf94d53dbae95a9aa5a85f43"
+    },
+    {
+      "rank": 91,
+      "sourcePath": "nano-banana-pro/images/2/NB_12743_3.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_12743_3.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "2e4d8025c80f3a0eb83fcf7a84e59b53eec01c89c070a8c8192787a658bb84a6"
+    },
+    {
+      "rank": 92,
+      "sourcePath": "nano-banana-pro/images/3/NB_16870_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_16870_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "75ea36fd8c4da24b968eab29c344ab3eb30f6a2ccf84f1d8f8256537d488788e"
+    },
+    {
+      "rank": 93,
+      "sourcePath": "nano-banana-pro/images/4/NB_23181_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_23181_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "98c1be89adffd54fce5597fe91378b5d0ee2d2198013af44d0ce8e8ca4058ecd"
+    },
+    {
+      "rank": 94,
+      "sourcePath": "nano-banana-pro/images/1/NB_05577_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05577_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "6ad02a945633f082ca645fdae79ba9315e0cd87988321dcc52b13300e5a78e32"
+    },
+    {
+      "rank": 95,
+      "sourcePath": "nano-banana-pro/images/2/NB_10147_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_10147_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "16b13c6efc1f90c067e115d82d46732677318549646e1323e16286d48817beb0"
+    },
+    {
+      "rank": 96,
+      "sourcePath": "nano-banana-pro/images/4/NB_24592_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_24592_0.jpg",
+      "eligibility": "no_confirmed_visible_gemini",
+      "sha256": "296b301d5aa1f214869574b1a437c2fa05ff1a666bc81b0ab25f8c412687fbc5"
+    },
+    {
+      "rank": 97,
+      "sourcePath": "nano-banana-pro/images/1/NB_05149_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05149_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "166280bf8c3a2b7730bf21c3356c5ecda292377286e660590173717128dd43b2"
+    },
+    {
+      "rank": 98,
+      "sourcePath": "nano-banana-pro/images/0/NB_01620_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_01620_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "ad38feab1fe03d830c5fce0510867d1f85e50b562fcd882b68e3b8ce687bf614"
+    },
+    {
+      "rank": 99,
+      "sourcePath": "nano-banana-pro/images/0/NB_03368_1.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_03368_1.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "56ab6c0abad772b941f3aba26647b597792a214a3f6d7fc0687f90ef44d3e9dc"
+    },
+    {
+      "rank": 100,
+      "sourcePath": "nano-banana-pro/images/3/NB_15530_0.jpg",
+      "source": "https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_15530_0.jpg",
+      "eligibility": "visible_bottom_right_gemini",
+      "sha256": "7792d913df62dd6fa78861b7026a86de727b39f26cc7a45611e1ec0ed4a15688"
+    }
+  ]
+}

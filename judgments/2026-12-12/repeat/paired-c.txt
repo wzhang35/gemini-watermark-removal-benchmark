@@ -1,0 +1,156 @@
+1 N
+2 T Faint dark lower point below crust
+3 N
+4 N
+5 TP Thin right tip and blurred color break on carpet stripe
+6 N
+7 N
+8 NP Smooth spot interrupts diagonal scuffs on curved rim
+9 NS Broken vertical dark edge of glass frame
+10 F Filled white sparkle on rim
+11 N
+12 N
+13 F Four pale tips with heavy dark upper outline
+14 NP Coarse speckled patch above PM
+15 NS Crossed and split strokes in final two letters
+16 F High-contrast hollow sparkle on floor
+17 F Fine dotted outline tracing sparkle in water
+18 TS Thin left point on orange paint and kink in diagonal trim
+19 N
+20 FS Fine sparkle edges and break in vertical frame
+21 NP Local crosshatched patch just above PM
+22 F Pale sparkle crosses bottom edge of jeans
+23 T Fine left tip in denim
+24 NP Patch of bright diagonal speckles in dark field
+25 F Faint hollow sparkle across grass
+26 T Thin dark left tip in denim
+27 N
+28 N
+29 N
+30 TP Fine right tip and smeared orange stripe on carpet
+31 F Four-point outline in dark background
+32 N
+33 NP Grainy patch above final letters
+34 N
+35 F Faint dotted sparkle under crust
+36 F Fine hollow sparkle in blue cloth
+37 F Pale sparkle crossing leg edge
+38 F Light four-point outline against green
+39 F Dark and light sparkle outline on water
+40 N
+41 F High contrast sparkle outline across frame
+42 F Very faint filled sparkle against black
+43 N
+44 F Thin four-point outline on green
+45 NP Local blue speckles on dark field
+46 T Dotted lower tip on patterned rug
+47 F Tan outlined sparkle over toes
+48 F Pale sparkle against green
+49 NS Dark horizontal newspaper panel interrupted in middle
+50 F Pale thin sparkle outline on beige
+51 N
+52 NP Short crosshatched patch along pavement shadow
+53 NS Diagonal breaks across final two letters
+54 TP Thin right tip with smeared break in orange carpet stripe
+55 F Faint sparkle outlined in dark background
+56 N
+57 T Very faint dotted left tip on black
+58 T Faint upper point above pavement joint
+59 T Faint lower tip with bright right curve on snow
+60 F Fine orange four-point outline on skin and rug
+61 N
+62 F Thin outlined sparkle on newspaper
+63 F Pale sparkle edged black on metal
+64 N
+65 N
+66 T Faint upper tip on pavement
+67 T Thin bottom tip on asphalt
+68 F Fine dark sparkle in cloth
+69 F Thin orange and gray sparkle on blurred street
+70 N
+71 T Dark lower point with brighter right curve on asphalt
+72 F Pale sparkle outline on beige surface
+73 N
+74 F White filled sparkle below crust
+75 T Fine upper point in snow
+76 F Fine orange outline across leg and carpet
+77 F Pale sparkle on tiled floor
+78 N
+79 F Faint sparkle outline over grass
+80 F High contrast hollow sparkle on brown floor
+81 F Fine amber outline of sparkle across newspaper
+82 T Speckled curves meet at right tip on black
+83 T Faint upper tip on orange paint
+84 F White sparkle on floor
+85 F Pale outlined sparkle on beige background
+86 N
+87 F Speckled sparkle outline on gray floor
+88 N
+89 F White sparkle on off-white background
+90 F Dark blue and white four-point outline on water
+91 F Gold outlined sparkle on grass
+92 FP White sparkle on street and separate black star-shaped blotch higher left
+93 FS Fine four-point outline and break in vertical dark frame
+94 FS White sparkle and duplicated neck and jacket on street
+95 T Black lower point between final letters
+96 F Four-point outline on wet street
+97 T Faint upper point above pavement joint
+98 N
+99 T Faint dotted left tip against black
+100 T Strong upper point against black fabric
+101 F Speckled hollow sparkle on gray floor
+102 T Faint lower point near toes
+103 T Thin left tip on denim
+104 F Bright outlined sparkle over knee
+105 F Speckled sparkle outline crosses leg and carpet
+106 NP Small crosshatched patch on light floor
+107 NP Local speckled smear across grass blade
+108 F Offset red and white sparkle on orange paint
+109 F Brown outlined sparkle on newspaper
+110 N
+111 N
+112 F Pale sparkle on beige surface
+113 N
+114 T Faint lower point on snow
+115 N
+116 NP Small crosshatched spot on turquoise water
+117 NP Colored grain patch in dark background
+118 NP Small patch of diagonal hatching on floor
+119 F White sparkle on metal edge
+120 NP Smeared patch interrupting orange stripe on carpet
+121 F Fine outlined sparkle on water
+122 N
+123 T Thin left point on stone seat
+124 F High contrast four-point outline on dark ground
+125 F Filled white sparkle in water
+126 F Filled white sparkle on floor
+127 F Speckled outline of sparkle on floor
+128 F High contrast hollow sparkle on floor
+129 F Fine sparkle outline across chips and price tag
+130 T Pale lower point near toes
+131 N
+132 F Bright hollow sparkle in dark background
+133 N
+134 T Dotted lower point among flowers
+135 F Bright outlined sparkle on dark field
+136 F Hollow four-point outline across pavement joints
+137 TS Faint left tip and kink in black diagonal edge
+138 F Speckled outline of sparkle over chips and shelf
+139 NP Crosshatched patch along street shadow
+140 N
+141 F Bright hollow sparkle on knee
+142 F Thin light sparkle outline against green
+143 N
+144 NP Crosshatched patch above PM
+145 N
+146 T Pale lower tip beneath speech bubble
+147 NP Colored speckle patch on black
+148 N
+149 F Fine dotted outline over snack bag and shelf
+150 F Very faint filled sparkle in dark cloth
+151 F Pink gray filled sparkle under glass case
+152 T Pale lower point beneath speech bubble
+153 NP Faint diagonal hatching in small patch on floor
+154 F Very faint yellow dotted sparkle on pale background
+155 T Outlined lower point in floral print
+156 T White upper point in dark fabric

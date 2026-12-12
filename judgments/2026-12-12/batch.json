@@ -1,0 +1,13 @@
+{
+  "judged_on": "2026-12-12",
+  "judge_sha256": "20a10709dc823bde789ca37591b4549fd9e968bd4e50e9e410582a6b7f2c2e52",
+  "files": {
+    "pairs.csv": "7618c4bb29e45f80be87a833eb696968ccc25860346393853337d4470416c966",
+    "solo-a.txt": "88adf1aba00bc992f87749b702a99c84b481da9b5fbb97f0773a8dd4ebdf645b",
+    "solo-b.txt": "6d3193e1a7d875c4f81d4fc82d4ba9da7e5332eb0fad7a72bf432ca7a81b7b14",
+    "solo-c.txt": "6897093568530bf766f84ed54a58eeff3d3e36d96ec2985b60864aaad88ddd71",
+    "paired-a.txt": "a38a833d02d5892db81fc6ed3a1b9432f3380496c3e8bf653c8c402fe1f7bb43",
+    "paired-b.txt": "8229fb04bd980d37e217e3bd434deab681350056ec21604649e07599e5d67b60",
+    "paired-c.txt": "7c9efbd07fa927893458e5f4c7316fbfe95976c1a57fb6ba5ea007e0727bff4f"
+  }
+}

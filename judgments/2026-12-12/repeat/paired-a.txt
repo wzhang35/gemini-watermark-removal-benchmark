@@ -1,0 +1,156 @@
+1 N
+2 F hollow light sparkle on green
+3 F filled pale sparkle on floor
+4 TS top point over a broken vertical rail edge
+5 F dark stippled sparkle on tile
+6 T fine left point on shin
+7 N
+8 T dark bottom point on label
+9 F dark stippled sparkle on floor
+10 N
+11 T faint lower point below shadow boundary
+12 N
+13 F hatched sparkle across shin and rug
+14 F gray sparkle below crust
+15 F pale sparkle with dark upper outline on roof
+16 N
+17 N
+18 N
+19 F stippled sparkle over leg and carpet
+20 T dark right tip on turquoise
+21 F thin luminous sparkle on black
+22 N
+23 F red and pale offset sparkle across orange border
+24 F faint dotted sparkle over horizontal shadow
+25 F fine bright sparkle on pavement
+26 NP round patch of coarse stippling above PM
+27 N
+28 F angular outlined sparkle on newspaper
+29 N
+30 F dark and light hollow sparkle on floor
+31 N
+32 T bright upper point on black
+33 T bottom point with fine right curve on asphalt
+34 F white sparkle on flooring
+35 N
+36 F faint yellow sparkle outline on beige
+37 N
+38 F outlined sparkle crossing paving seam
+39 N
+40 N
+41 T pale lower point on snow
+42 N
+43 N
+44 T fine dark right point near foam
+45 F faint dark sparkle under fabric edge
+46 N
+47 N
+48 T left point traced on denim
+49 N
+50 N
+51 FP pale sparkle remains and new black patch higher on curb
+52 F strong light outline on dark wall
+53 F hollow sparkle over pavement
+54 T fine right point in blue fabric
+55 F outlined sparkle over grass
+56 F hatched sparkle across flooring
+57 N
+58 N
+59 N
+60 N
+61 T dotted lower point on dark background
+62 N
+63 N
+64 F pale outlined sparkle in grass
+65 T faint light left point on beige
+66 TS faint left point and dark protrusion on orange rim
+67 T faint lower point below horizontal boundary
+68 N
+69 N
+70 F black and white outlined sparkle across frame
+71 N
+72 N
+73 F pale sparkle bordered in gray on roof
+74 N
+75 N
+76 N
+77 N
+78 N
+79 T black bottom tip between final letters
+80 F dotted sparkle outline across newspaper
+81 N
+82 N
+83 N
+84 T faint yellow right tip on off-white field
+85 N
+86 F white sparkle with black upper rim
+87 F dim outlined sparkle on black
+88 N
+89 T light lower point in snow
+90 F dark blue and white outlined sparkle in water
+91 T fine right point on blue fabric
+92 T dark left point on jeans
+93 F outlined sparkle in water below stone
+94 N
+95 T dark lower point over price label
+96 N
+97 F dim gray sparkle on black
+98 T orange upper and left tips by black border
+99 FS white sparkle remains and torso duplicated across street
+100 N
+101 NP small smooth dark spot amid grainy asphalt
+102 NP coarse stipple patch above PM
+103 N
+104 T faint top point in light patch
+105 N
+106 F pale sparkle outline on grass
+107 N
+108 N
+109 N
+110 N
+111 T faint stippled right point on floor
+112 N
+113 FS inverted sparkle with strokes of final letters cut through
+114 F light hollow sparkle over dark leg
+115 N
+116 T dotted bright right tip on dark background
+117 NP localized coarse patch above PM
+118 T stippled right point on water
+119 N
+120 T bright upper point against black
+121 T faint left point on pavement
+122 T faint dotted bottom point on dark field
+123 F silver outlined sparkle by knee
+124 F dark edged sparkle on pavement
+125 T pale left point over paving
+126 F dotted sparkle crossing newsprint
+127 F outlined sparkle crossing price tag
+128 F faint gray filled sparkle on roof
+129 N
+130 TS faint left point and dark bump along orange border
+131 N
+132 T pale turquoise lower point over flowers
+133 N
+134 N
+135 F pale outlined sparkle on green
+136 N
+137 N
+138 N
+139 N
+140 F brown hollow sparkle on foot
+141 F hollow light sparkle on green
+142 F near black inverted sparkle below crust
+143 N
+144 T very faint left tip on beige
+145 T dark left tip on denim
+146 FS dark sparkle and cut strokes in final letters
+147 T pale lower tip beneath speech bubble
+148 T bottom point traced on asphalt
+149 F outlined sparkle on floor
+150 N
+151 T faint lower point below balloon
+152 TS light top point and broken vertical frame edge
+153 F pinkish filled sparkle on tile
+154 N
+155 T fine right tip on carpet
+156 F light outlined sparkle on dark wall

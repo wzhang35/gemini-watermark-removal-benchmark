@@ -1,0 +1,13 @@
+{
+  "judged_on": "2026-12-12",
+  "parent_sha256": "cab6256278c8b87bec7c87f108e7944fc535818fd65532971b6657eac62a87c3",
+  "purpose": "Repeat the same presentation order in six fresh contexts for stability only. Compare three-pass method means against a 3-point target. The primary scores remain unchanged.",
+  "files": {
+    "solo-a.txt": "009822e8e3a479a9fa21378af42a72d151bb90b7a25ff9ebac7fbc3303ad075e",
+    "solo-b.txt": "9a3e492c94427d562bd403c02d6a46d67001f1798034576cc87afe393fb4f675",
+    "solo-c.txt": "869d4ccc44105f898b76a3177f85b032ba614d91a86f6a995408c2e841caf012",
+    "paired-a.txt": "cd6d57305a8e6a28be10e46c53f895270954368db9f335a4e856c154c47023bb",
+    "paired-b.txt": "aabc60f0fdd45269715f926c3678292132397986d08e3eeb3f5382c1114d56ea",
+    "paired-c.txt": "4801ddaefabd9338a5a6fc15f56de6d8707b134ef9d25945e01381d3f95a20f9"
+  }
+}

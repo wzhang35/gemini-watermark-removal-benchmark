@@ -1,0 +1,156 @@
+1 N
+2 Y Faint charcoal four-point silhouette on black ground
+3 N
+4 Y Double-edged star outline on blue water
+5 N
+6 N
+7 Y Bright star with dark rim on gray metal
+8 N
+9 N
+10 Y Orange four-point outline over foot
+11 N
+12 Y White four-point mark over water
+13 Y Thin ochre star outline across newsprint
+14 N
+15 Y Fine dark star outline on blue jeans
+16 N
+17 N
+18 N
+19 Y Grainy but defined hollow star on gray floor
+20 N
+21 N
+22 N
+23 N
+24 Y White four-point star on gray metal
+25 N
+26 N
+27 N
+28 N
+29 Y Hollow star with black and white edges over pavement
+30 Y Pale thin star outline on tan grass
+31 Y Very faint greenish four-point silhouette on black cloth
+32 N
+33 N
+34 Y Thin orange star outline across newspaper
+35 N
+36 Y Fine brown four-point outline over gray curb
+37 N
+38 N
+39 N
+40 N
+41 N
+42 N
+43 N
+44 Y Silver star outline on dark brown
+45 Y Gold four-point outline across leg and rug
+46 Y White and dark four-point stars over purple road
+47 N
+48 Y Pale upper star contour with left, top and right tips on black
+49 Y White star on gray floor
+50 N
+51 N
+52 N
+53 Y Thin dark star outline over pavement
+54 Y Dark star outline on blue denim
+55 N
+56 N
+57 Y Fine four-point outline straddling brown door frame
+58 Y Faint white star outline over beige floor
+59 N
+60 N
+61 N
+62 N
+63 Y Blue and white star outline over water
+64 N
+65 Y Four-point outline with a white top edge on pavement
+66 N
+67 Y Gold hollow star across snack package and shelf
+68 N
+69 Y Silver star outline over dark trousers
+70 N
+71 Y Pale four-point star on green
+72 N
+73 N
+74 Y Large gray four-point star beneath crust
+75 Y Faint light star outline on foot
+76 Y Faint pale star outline over gray paving
+77 Y Thin blue-black four-point outline in dark background
+78 N
+79 Y Faint light four-point star on curved gray metal
+80 Y Thin hollow star with light lower rim on asphalt
+81 N
+82 Y Blue and dark star outline over reflective road
+83 N
+84 N
+85 Y Fine star outline across brown door frame
+86 N
+87 N
+88 N
+89 N
+90 Y Fine blue star outline over turquoise water
+91 N
+92 Y Silver star outline on dark brown
+93 Y Thin pale and dark star outline over asphalt
+94 Y Dark blue star outline on near-black
+95 N
+96 Y Fine white and green star outline on bushes
+97 N
+98 N
+99 Y Fine pale star outline over blurred grass
+100 Y Faint four-point outline on blue sleeve
+101 N
+102 Y Faint light star outline over cream floor
+103 N
+104 N
+105 Y Upper three points of gray star on black cloth
+106 N
+107 Y Gold star outline across leg and carpet
+108 N
+109 N
+110 Y Thin dark star outline on denim
+111 Y Blue four-point outline over turquoise water
+112 Y Brown four-point outline across newspaper
+113 Y Gold star outline over grass
+114 Y Light star over purple roadway
+115 Y White star over leg and carpet
+116 Y Large thin star outline on paving
+117 Y Fine pale star outline on foot
+118 N
+119 Y White star over pale gray
+120 Y Silver star outline on green
+121 N
+122 Y White four-point star over gray floor
+123 Y White star across chip bag and shelf
+124 N
+125 N
+126 N
+127 N
+128 Y Thin white four-point outline over green
+129 Y Light and dark star outline on sunlit pavement
+130 Y Speckled hollow four-point star on gray floor
+131 Y Pinkish four-point star on gray floor
+132 Y White star with dark edge over gray metal
+133 Y Fine gold four-point outline on leg and carpet
+134 Y Red and cream star outline on orange
+135 N
+136 Y White star on gray floor
+137 Y White star across denim and cream floor
+138 N
+139 Y Faint light orange star outline against orange panel
+140 Y Golden four-point outline across snack bag and shelf
+141 N
+142 Y Cream star outline on beige
+143 N
+144 Y White and brown hollow star across door frame
+145 N
+146 Y White four-point star on curved metal
+147 Y Fine pale and dark star outline on blue cloth
+148 Y Faint pale outline of star over shadowed pavement
+149 N
+150 Y Fine gold hollow star on gray floor
+151 N
+152 N
+153 N
+154 N
+155 N
+156 Y Silver hollow star over dark blue

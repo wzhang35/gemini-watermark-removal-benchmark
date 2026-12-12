@@ -1,0 +1,156 @@
+1 N
+2 N
+3 N
+4 Y Pale pink four-tip fill on the gray floor
+5 Y Thin rippled outline with flared sides and lower tip in turquoise water
+6 Y Pale four-point silhouette on the curved gray metal
+7 N
+8 N
+9 N
+10 Y Sharp dark and light four-tip outline on the shadowed ground
+11 N
+12 Y Embossed four-tip contour on brown pavement
+13 Y Dark four-point silhouette with a light upper edge on black
+14 Y Large thin hollow star across gray tile seams
+15 N
+16 Y Four-point dark outline with a pale lower edge on the floor
+17 N
+18 N
+19 N
+20 N
+21 N
+22 Y Striped four-tip contour across the leg and beige rug
+23 N
+24 N
+25 Y Orange edged four-point mark on the foot
+26 Y Fine pale outline with two side tips and a lower tip under the speech bubble
+27 N
+28 Y Small pale four-tip outline on beige
+29 Y White filled four-tip star on off-white
+30 N
+31 Y Fine four-point outline straddling the brown door frame
+32 N
+33 Y Bright hollow four-point star on dark blue clothing
+34 N
+35 Y Large gray four-point fill beneath the crust against black
+36 Y Distinct four-tip outline across a dark blue shadow and rippling water
+37 Y Thin pale three-tip lower contour on gray beneath the word balloon
+38 N
+39 Y Bright top point curving to left and right tips on black fabric
+40 Y Thin dark top and left curves meeting a lower point on the blue denim
+41 N
+42 N
+43 N
+44 Y Faint four-tip outline crossing the chips and blue shelf rail
+45 N
+46 N
+47 Y Light gray four-tip fill on the floor under glass steps
+48 N
+49 N
+50 N
+51 Y Four-tip outline on blue water with a bright lower right edge
+52 N
+53 Y Thin four-point contour over the red snack bag and shelf
+54 N
+55 Y Faint three-tip upper outline on orange above the black trim
+56 N
+57 Y Red and white four-tip outline on orange and black
+58 Y White filled four-point mark over gray floorboards
+59 N
+60 N
+61 Y Fine four-tip outline on blue and purple pavement
+62 Y Pale striped outline with two wings and lower point on blurred grass
+63 Y Very dark gray filled star with four projecting tips on black
+64 Y White four-point fill with black border on curved metal
+65 Y White four-tip silhouette over the leg and carpet
+66 N
+67 N
+68 N
+69 N
+70 N
+71 Y Bright top and two side tips joined by curves on shadowed red cloth
+72 N
+73 N
+74 Y Pale hollow four-tip star on green
+75 Y Dark inverted side tips and lower point against near-black under the crust
+76 N
+77 N
+78 Y White filled four-tip shape in blue water
+79 N
+80 Y Thin pale contour with two sides and lower point on shadowed pavement
+81 N
+82 N
+83 Y Faint four-point outline on dark blue with bright upper left edge
+84 Y Striped four-point outline across the leg and floor
+85 N
+86 Y White four-point shape on a red bag and price rail
+87 N
+88 Y Silver hollow four-point star on dark brown
+89 Y Faint light contour with upper left and bottom tips on beige
+90 N
+91 Y Striped four-point outline on blurred gray pavement
+92 Y White filled four-tip shape over the gray planks
+93 Y Pale filled four-tip mark straddling denim and the floor
+94 N
+95 Y Thin light hollow four-tip outline on green
+96 Y Strong black and white four-tip contour over the wooden door edge
+97 Y Fine striped four-tip outline on gray floorboards
+98 N
+99 N
+100 N
+101 N
+102 N
+103 Y Rippled four-point rim over the leg and beige carpet
+104 Y Thin four-point rim across newspaper images and text
+105 N
+106 Y Faint hollow four-point shape in the blue sleeve with a pale upper left edge
+107 N
+108 Y Fine four-point contour with dark lower right edge on blue cloth
+109 N
+110 N
+111 N
+112 Y Fine silver four-point outline against dark brown
+113 Y Bright double-edged four-tip outline against dark blue
+114 Y White filled star with four tips on the rounded gray metal
+115 Y Light gray four-tip silhouette on the curved dock edge
+116 N
+117 Y Faint lighter filled shape with two wings and lower point on black cloth
+118 Y Dark top left and bottom contour points over the denim
+119 Y Fine striped four-point outline near the foam in turquoise water
+120 Y Translucent four-point star overlapping the last two white letters on black
+121 N
+122 N
+123 N
+124 N
+125 Y Striped outline with two side points and bottom point on blurred grass
+126 N
+127 N
+128 Y Strong striped four-tip outline on the gray floor
+129 Y Light green filled four-point star on dark green
+130 N
+131 Y Gold four-tip contour in the blurred grass
+132 N
+133 N
+134 Y Gold edged four-point outline over the snack bag and shelf tag
+135 Y Fine four-tip contour across the newspaper print
+136 N
+137 N
+138 Y Pale four-tip fill with contrasting rim along the metal
+139 Y Fine four-tip rim over brown newsprint
+140 Y Pale four-tip fill on the wet purple street
+141 Y Translucent four-tip shape across the last two white letters on black
+142 Y Dark rippled four-tip outline on gray tiles
+143 Y Sharp four-point rim on sunlit brown paving
+144 N
+145 N
+146 Y Faint four-tip outline across the dark and tan door edge
+147 N
+148 Y White filled four-point shape over the purple pavement
+149 N
+150 N
+151 N
+152 N
+153 Y Pale filled four-point silhouette on the light beige floor
+154 N
+155 Y Thin pale hollow star with four tips against beige
+156 Y Bright thin four-point outline on green

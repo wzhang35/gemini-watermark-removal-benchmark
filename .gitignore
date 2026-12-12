@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.zip
+.env*
+private/
+views.csv

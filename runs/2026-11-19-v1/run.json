@@ -1,0 +1,42 @@
+{
+  "run_id": "2026-11-19-v1",
+  "dataset": "v1",
+  "dataset_sha256": "4bb0f2e846fb98060d28436002acf6ca5cf14c156ea7dc7403faa9c40e511b3f",
+  "tested_on": "2026-11-19",
+  "last_test_date": "2026-11-19",
+  "methods": [
+    {
+      "method": "GemClean",
+      "tested_on": "2026-11-19",
+      "last_test_date": "2026-11-19",
+      "interface": "local CPU PyTorch FP32",
+      "notes": "local CPU PyTorch FP32, native bottom-right 256 × 256; no network calls",
+      "checkpoint_sha256": "980caaf732ece21e3aab5663ec65b29f5436a0b37a52a14ba485ecc9e7b948ab"
+    },
+    {
+      "method": "geminiwatermark.io",
+      "tested_on": "2026-11-19",
+      "last_test_date": "2026-11-19",
+      "interface": "public web",
+      "url": "https://geminiwatermark.io/",
+      "notes": "Public web tool with default settings. We collected 39 outputs in batches and one through the single-image workflow."
+    },
+    {
+      "method": "geminiwatermarkremover.io",
+      "tested_on": "2026-11-19",
+      "last_test_date": "2026-11-19",
+      "interface": "public web",
+      "url": "https://geminiwatermarkremover.io/",
+      "notes": "Public web tool with default settings. We collected 39 outputs in batches and one through the single-image workflow."
+    },
+    {
+      "method": "gradually.ai",
+      "tested_on": "2026-11-19",
+      "last_test_date": "2026-11-19",
+      "interface": "public web",
+      "url": "https://www.gradually.ai/en/gemini-watermark-remover/",
+      "notes": "Public web tool with default settings, one image at a time. We preloaded the four public watermark templates and blocked network requests during image processing."
+    }
+  ],
+  "results_sha256": "51d9d7cfb0e82f4c4fa1ddb7abddb4f9dbd13695486858d006a94bbf298e43c3"
+}

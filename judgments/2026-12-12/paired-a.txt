@@ -1,0 +1,156 @@
+1 N
+2 F Thin hollow four-point outline on green.
+3 F Solid pale sparkle on floor.
+4 F Light and dark sparkle contours across frame.
+5 F Grainy dark four-point silhouette on floor.
+6 F Speckled sparkle straddling leg and rug.
+7 N
+8 T Dotted lower tip runs into the price label.
+9 F Dark speckled four-point shape on floor.
+10 N
+11 F Fine stippled sparkle visible against pavement.
+12 F Faint dotted four-point contour over foot.
+13 F Striped sparkle across leg edge.
+14 F Solid gray sparkle below crust.
+15 F Light filled sparkle with dark upper rim on metal.
+16 N
+17 T Faint speckled left point on green.
+18 N
+19 F Crosshatched sparkle over leg and rug.
+20 F Dotted sparkle with sharp right and lower curves in water.
+21 F Faint pale and dark sparkle edges on black background.
+22 F Very faint dotted four-point shape in black foreground.
+23 F Red and pale offset contours form a sparkle at orange edge.
+24 F Stippled four-point rim over pavement.
+25 F Hollow sparkle with a bright curve on wet ground.
+26 F Dotted four-point texture above PM.
+27 N
+28 F Gold-edged sparkle over newsprint.
+29 F Faint colored speckles form four points on dark surface.
+30 F Thin bright and dark sparkle outline on floor.
+31 N
+32 T Upper point outlined in white on dark cloth.
+33 F Dotted four-point outline with pale lower right curve on asphalt.
+34 F Solid white sparkle on floor.
+35 F Fine hatched sparkle across foot.
+36 F Thin hollow sparkle traced on beige ground.
+37 N
+38 F Complete light and dark sparkle rim over paving.
+39 T Pale curves meet in a bottom point on snow.
+40 F Extremely faint dotted sparkle against black.
+41 T Fine pink-gray curves meet at lower point in snow.
+42 N
+43 N
+44 F Fine red stippled sparkle contour in blue water.
+45 F Very faint grainy sparkle on dark velvet.
+46 F White sparkle straddling jeans and floor.
+47 F White filled sparkle on flooring.
+48 T Dotted left point on denim by hem.
+49 N
+50 F Faint dotted sparkle low on dark background.
+51 FP White sparkle on street and separate black star-shaped patch above left.
+52 F Thin white sparkle outline beside shoulder.
+53 F Hollow dark and pale edged sparkle on street.
+54 F Stippled sparkle outlined on blue sleeve.
+55 F Gold-edged hollow sparkle over grass.
+56 F Four-point hatched shape on floor.
+57 N
+58 T Speckled lower point above orange carpet stripe.
+59 T Pale left tip beside rail on metal.
+60 N
+61 F Dark four-point center with dotted rim on black.
+62 T Fine striped upper tip crossing orange carpet line.
+63 F Fine lined sparkle across floral fabric.
+64 F Stippled four-point outline in grass.
+65 F Very pale sparkle rim on beige surface.
+66 T Faint upper point and dark left tip on orange paint.
+67 F Fine dotted sparkle across edge of shadow.
+68 N
+69 T Fine stippling traces top point above last letters.
+70 F High-contrast hollow sparkle across door frame.
+71 N
+72 F Very dark dotted sparkle below crust.
+73 F Pale sparkle with thin dark rim on metal.
+74 T Fine dotted left tip in stone.
+75 T Fine upper tip over leaf pattern.
+76 F White filled sparkle on cream floor.
+77 N
+78 N
+79 T Black point below final letters.
+80 F Gold dotted sparkle on newspaper.
+81 N
+82 N
+83 T Faint dotted upper tip on studio floor.
+84 F Faint yellow dotted sparkle on ivory surface.
+85 N
+86 F Light sparkle with black upper arc on metal.
+87 F Faint hollow sparkle in dark background.
+88 T Faint curved lines meet at left point on stone.
+89 T White lower point on snow.
+90 F Blue and white sparkle outline on water.
+91 F Hollow dotted outline of sparkle on sleeve.
+92 T Fine curved left tip on denim.
+93 F Four-point outline with bright lower edge in water.
+94 F White sparkle on blue water.
+95 F Dotted sparkle over yellow chips and shelf edge.
+96 N
+97 F Faint lighter filled sparkle against black.
+98 T Orange upper point outlined above black trim.
+99 FS White sparkle on road and duplicated torso bisecting the shoulder.
+100 T Very faint grainy left point at knee.
+101 N
+102 F Stippled four-point shape just above timestamp.
+103 T Faint yellow left tip against grass.
+104 F Pale filled sparkle on beige ground.
+105 F White filled sparkle on green.
+106 F Pale hatched sparkle on grass.
+107 N
+108 T Very faint dotted lower tip against ivory.
+109 T Dotted upper point on paving by diagonal seam.
+110 N
+111 F Hatched sparkle on studio floor.
+112 N
+113 T Dark lower point visible between final letters.
+114 F Silver hollow sparkle on dark knee.
+115 F Pale sparkle over leg and rug.
+116 F Dark four-point shape with stippled pale rim.
+117 F Grainy sparkle above timestamp.
+118 F Fine hatch pattern forms sparkle in blue water.
+119 N
+120 T White curved sides meet at top point on velvet.
+121 F Fine pale sparkle outline in shadow on paving.
+122 F Speckled four-point silhouette on black.
+123 F Silver sparkle outline over knee.
+124 F Thin dark and pale rim forms sparkle on street.
+125 F Faint scratch-like sparkle outline on paving.
+126 F Golden sparkle rim on newspaper.
+127 F Dotted sparkle across chip bag and label.
+128 F Flat gray sparkle on metal.
+129 N
+130 T Faint dark left tip on orange paint.
+131 N
+132 F Speckled four-point outline across floral pattern.
+133 F Faint stippled four-point outline below crust.
+134 F Very faint dotted sparkle against black beneath bread.
+135 F Hollow white-edged sparkle on green.
+136 F White sparkle across package and price label.
+137 T Faint dotted lower point among reflections.
+138 N
+139 N
+140 F Warm gold sparkle outline on foot.
+141 F Thin light hollow sparkle against green.
+142 F Dark inverted sparkle below crust.
+143 N
+144 F Faint outlined sparkle against cream background.
+145 T Dotted left point on denim beside outer seam.
+146 T Dark lower tip between final letters.
+147 T Faint pointed lower contour below speech bubble.
+148 F Dotted four-point outline with bright lower curve on asphalt.
+149 F White and dark hollow sparkle on paving.
+150 T Pale dotted upper point on floor.
+151 T Fine gray lower point beneath speech bubble.
+152 F Light and dark lined sparkle over glass frame.
+153 F Faint pinkish filled sparkle on floor.
+154 N
+155 F Fine dotted sparkle across orange and green carpet pattern.
+156 F Fine white sparkle outline beside shoulder.

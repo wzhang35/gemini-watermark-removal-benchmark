@@ -1,0 +1,156 @@
+1 Y Dotted four-point outline across chips and shelf
+2 Y Bright and dark outline over door frame
+3 N
+4 N
+5 N
+6 N
+7 N
+8 N
+9 Y Gold four-point outline against grass
+10 N
+11 N
+12 N
+13 Y White star and dark inverted star on wet street
+14 Y White filled sparkle on curved metal
+15 Y Silver hollow star on navy leg
+16 N
+17 N
+18 N
+19 Y Fine pink four-point outline over turquoise water
+20 N
+21 N
+22 N
+23 Y Light hollow star against dark wall
+24 N
+25 N
+26 N
+27 N
+28 N
+29 Y White filled star on gray floor
+30 N
+31 Y Fine curved star outline over curb shadow
+32 Y Light and dark hollow star on paving
+33 Y Faint orange star outline near black trim
+34 N
+35 N
+36 N
+37 N
+38 N
+39 Y Brown four-point outline against newsprint
+40 Y Thin pink star contour on turquoise surf
+41 N
+42 N
+43 Y Thin four-point outline on wet pavement
+44 N
+45 N
+46 Y Speckled four-point outline on gray floor
+47 Y Large thin hollow star on paving stones
+48 N
+49 Y Filled white sparkle on gray flooring
+50 N
+51 N
+52 Y Four-point outline over warm paving
+53 Y Bronze hollow star on newsprint
+54 N
+55 N
+56 Y Pale hollow sparkle on beige surface
+57 N
+58 Y Thin four-point border across door frame
+59 N
+60 Y White hollow star on green bushes
+61 Y Fine four-point contour on snacks and shelf
+62 N
+63 N
+64 Y Faint pale four-point rim on shaded paving
+65 N
+66 N
+67 N
+68 N
+69 Y Red and white star border across orange panel
+70 Y Faint pink filled star on gray floor
+71 N
+72 N
+73 N
+74 N
+75 Y Gold star outline over leg and carpet
+76 N
+77 Y Bright top and side tips joined on black fabric
+78 N
+79 N
+80 Y Dark side and lower star tips below crust
+81 N
+82 N
+83 Y Blue and white star outline over water
+84 N
+85 N
+86 N
+87 Y Black and white hollow star on pavement
+88 N
+89 N
+90 Y Grainy four-point rim on floor
+91 N
+92 N
+93 Y Fine gold four-point rim over floorboards
+94 Y Dark star with pale edge on pavement
+95 Y Blue and silver outline against rippling water
+96 N
+97 N
+98 N
+99 Y White star on wet pavement
+100 N
+101 N
+102 Y Gold four-point outline on foot
+103 N
+104 Y Fine white hollow star on green
+105 Y Crosshatched pointed star across chip bag and shelf
+106 N
+107 Y Thin star rim crossing door trim
+108 Y Large gray filled star under pizza crust
+109 Y Silver hollow star against dark wall
+110 N
+111 Y Filled white star across leg and floor
+112 N
+113 N
+114 Y White filled star on chips and shelf
+115 Y Orange hollow star over leg and rug
+116 Y Pale sparkle on curved metal
+117 Y Dim hollow sparkle against dark teal
+118 N
+119 N
+120 Y Bronze four-point border on newspaper
+121 Y White filled sparkle at edge of jeans
+122 N
+123 N
+124 N
+125 N
+126 N
+127 N
+128 N
+129 Y White hollow sparkle on green
+130 N
+131 N
+132 Y White filled star on blue water
+133 N
+134 N
+135 N
+136 N
+137 Y White star on worn metal
+138 Y Silver upper and side tips linked on dark red cloth
+139 Y Silver outline on dark blue pants
+140 N
+141 N
+142 Y Filled pale star on green bushes
+143 N
+144 Y White sparkle against ivory background
+145 N
+146 N
+147 N
+148 Y Gold hollow star over leg and rug
+149 N
+150 Y Four-point outline in dark teal shadow
+151 N
+152 Y Dim gray filled star in near black foreground
+153 Y Pale sparkle on curved metal
+154 N
+155 N
+156 Y White filled sparkle over gray floorboards
