@@ -31,15 +31,27 @@ The sample includes 40 Nano Banana Pro and 10 Nano Banana 3 images. We show tran
 
 ## Examples
 
-| Method | p016 · Upholstery | p070 · Flatbread | p041 · Staircase |
-| --- | :---: | :---: | :---: |
-| Input | ![p016 Input – Sofa and rug](https://gemclean.app/benchmarks/gemini-visible-40/p016-input.webp) | ![p070 Input – Crust against black](https://gemclean.app/benchmarks/gemini-visible-40/p070-input.webp) | ![p041 Input – Glass stairs](https://gemclean.app/benchmarks/gemini-visible-40/p041-input.webp) |
-| GemClean | 100 | 50 | 100 |
-| geminiwatermark.io | 0 | 66.7 | 0 |
-| geminiwatermarkremover.io | 0 | 66.7 | 0 |
-| gradually.ai | 0 | 50 | 0 |
+Read each row from left to right. Find the sparkle in the input, then check the same spot in the four outputs. **Can you still trace its points? Does the surrounding pattern continue naturally?** The numbers are three-pass scores out of 100 for that image.
 
-**Why did GemClean score 50 on `p070`?** No pass found a recognizable sparkle in the output alone. With the input beside it, all three found a faint dark tip below the crust. [Pass a](judgments/2026-12-15/paired-a.txt#L76) · [Pass b](judgments/2026-12-15/paired-b.txt#L31) · [Pass c](judgments/2026-12-15/paired-c.txt#L49)
+### 1. A hollow outline still counts · `p041`
+
+![Floor below the stairs. GemClean 100, geminiwatermark.io 0, geminiwatermarkremover.io 0, gradually.ai 0.](examples/p041.svg)
+
+Look just below the curved base of the stairs. GemClean leaves a smooth floor. The next two outputs lose the white fill but keep a speckled four-point outline. The last retains a solid sparkle. All three shapes were recognizable without the input in every pass.
+
+### 2. Removing the mark can blur the pattern · `p100`
+
+![Carpet. GemClean 50, geminiwatermark.io 66.7, geminiwatermarkremover.io 50, gradually.ai 50.](examples/p100.svg)
+
+Follow the orange stripe from the left. All three passes flagged a [teal smear](judgments/2026-12-15/paired-a.txt#L78) in GemClean’s output, cutting its score to **50**. For geminiwatermark.io, two passes found a faint tip beside the input and one found no defect. Those scores of 50, 50 and 100 average **66.7**.
+
+### 3. A faint trace can be hard to spot · `p086`
+
+![Sea foam. GemClean 100, geminiwatermark.io 50, geminiwatermarkremover.io 0, gradually.ai 0.](examples/p086.svg)
+
+Look to the right of the white foam. No pass found a trace or new damage in GemClean’s output. In the next output, the judge picked up the fine striped shape only when comparing with the input. In the last two, the dotted outline was recognizable in the outputs alone.
+
+These examples illustrate specific scoring decisions. Each figure enlarges the bottom-right 112 × 112 pixels of the 384 × 384 crops used for judging. [Original images and attribution](datasets/README.md#nano-banana-pro-selection) · [Goku OpenLab](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [All per-image scores](runs/2026-12-15-v1.1/scores.csv)
 
 ## Verify the results
 
