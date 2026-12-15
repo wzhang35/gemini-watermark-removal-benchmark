@@ -27,4 +27,4 @@ Follow each row's `source_image` URL and compare the unmodified download with `i
 
 Goku OpenLab declares [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the source dataset. This repository links to the original host and includes no full-resolution images. No watermark-free reference was available for these cases.
 
-[Results](../README.md) · [Evaluation method](../METHOD.md)
+[Results](../README.md) · [Evaluation Protocol (2026-12-12)](../METHOD.md)

@@ -9,9 +9,8 @@
       "method": "GemClean",
       "tested_on": "2026-11-19",
       "last_test_date": "2026-11-19",
-      "interface": "local CPU PyTorch FP32",
-      "notes": "local CPU PyTorch FP32, native bottom-right 256 × 256; no network calls",
-      "checkpoint_sha256": "980caaf732ece21e3aab5663ec65b29f5436a0b37a52a14ba485ecc9e7b948ab"
+      "interface": "benchmark submission",
+      "notes": "The benchmark authors supplied the outputs for this method."
     },
     {
       "method": "geminiwatermark.io",
