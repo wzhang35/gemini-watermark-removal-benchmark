@@ -1,0 +1,98 @@
+1 Y Dark four-tip outline on gray ground
+2 Y White filled sparkle on wood
+3 N
+4 N
+5 N
+6 N
+7 N
+8 Y Black four-point silhouette on blue-black backdrop
+9 N
+10 N
+11 Y Pale four-point sparkle across diagonal red lines
+12 Y Light yellow four-point star on yellow poster
+13 N
+14 Y Dark four-tip contour over green leaves
+15 Y Black four-point mark in green foliage
+16 Y Brown hollow sparkle on brown gradient
+17 N
+18 N
+19 Y Pale four-tip sparkle by stone column base
+20 N
+21 Y White four-point sparkle on wood
+22 N
+23 N
+24 Y Thin four-tip contour on purple wet pavement
+25 N
+26 Y Light filled sparkle on rippled gray surface
+27 N
+28 N
+29 N
+30 N
+31 N
+32 N
+33 N
+34 N
+35 Y White four-point mark on curved metal edge
+36 N
+37 N
+38 N
+39 N
+40 N
+41 N
+42 N
+43 N
+44 N
+45 Y Thin hollow four-point outline on green
+46 N
+47 N
+48 N
+49 N
+50 N
+51 N
+52 Y Gray solid four-tip sparkle on black
+53 Y Thin brown four-point outline on wooden surface
+54 N
+55 N
+56 Y Pale four-point sparkle on yellow poster
+57 Y Gray hollow four-point star on white and gray sparkle on black
+58 N
+59 N
+60 N
+61 Y Small dark four-tip outline on brown
+62 N
+63 N
+64 N
+65 N
+66 Y White sparkle on stone near column
+67 Y Thin dark four-point contour on red snack bag
+68 Y Large gray four-point silhouette on black
+69 Y White sparkle beside chopsticks on wooden table
+70 Y Cream four-tip star across leg and floor
+71 Y Faint four-point outline over blurred grass
+72 Y White four-tip mark across bag and shelf
+73 Y Light left, top and right tips linked by concave edges on dark cloth
+74 Y Filled gray sparkle on black
+75 N
+76 Y Pale four-point mark across denim and floor
+77 N
+78 N
+79 Y Light four-tip silhouette on wet ground
+80 Y Thin dark sparkle outline on blue fabric
+81 N
+82 Y Small pale sparkle across red stripes
+83 Y White four-point silhouette on blue water
+84 N
+85 N
+86 Y White four-point star on metal surface
+87 N
+88 N
+89 N
+90 Y Light gray four-tip star on green
+91 Y White filled sparkle on ivory surface
+92 Y Thin four-tip outline on brown pavement
+93 N
+94 Y Gray filled four-tip star on white
+95 N
+96 N
+97 N
+98 N

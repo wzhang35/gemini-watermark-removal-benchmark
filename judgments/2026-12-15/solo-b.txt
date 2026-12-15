@@ -1,0 +1,98 @@
+1 N
+2 N
+3 N
+4 N
+5 N
+6 N
+7 N
+8 Y Hollow four-point outline on sunlit brown paving
+9 N
+10 N
+11 N
+12 Y Thin four-tip outline on blue and pink wet pavement
+13 Y White four-point silhouette on off-white ground
+14 N
+15 Y Gray four-point silhouette on black below crust
+16 N
+17 N
+18 Y Pale four-point silhouette on tiled floor beside column
+19 Y Thin hollow four-point outline on green foliage
+20 N
+21 N
+22 Y White four-tip shape on wood near chopsticks
+23 Y Left, top and right tips joined by concave pale edges on dark velvet
+24 N
+25 Y White four-point silhouette across leg and rug
+26 N
+27 N
+28 N
+29 Y Dark four-point outline on brown ground
+30 Y Gray four-point silhouette on black
+31 Y Faint hollow four-tip outline on blurred grass
+32 Y Small pale four-tip silhouette on red stripes
+33 N
+34 N
+35 Y Four-point dark outline across snack bag and shelf
+36 N
+37 Y Dark four-tip outline on gray pavement
+38 Y Gray four-point shape on black
+39 Y Gray four-point shape on white
+40 N
+41 Y Pale four-point silhouette on yellow below picnic mat
+42 N
+43 Y White four-tip shape over rippling water
+44 N
+45 Y Thin dark four-tip outline on brown ground
+46 N
+47 N
+48 Y Pale four-point shape on yellow below mat
+49 N
+50 N
+51 Y Gray hollow four-point outline on white
+52 N
+53 Y Pale four-point silhouette on rough wet ground
+54 Y Dark four-tip outline on near-black background
+55 Y White four-tip shape over snack shelf
+56 N
+57 N
+58 N
+59 Y White four-point silhouette across jeans and floor
+60 Y White four-tip shape on wood beside chopsticks
+61 Y Bright four-point silhouette on curved metal edge
+62 N
+63 Y Fine four-tip outline on wood below coffee beans
+64 N
+65 N
+66 Y Pale four-tip silhouette over wet textured ground
+67 N
+68 Y Pale four-tip shape across red stripes
+69 Y White four-tip shape on curved metal surface
+70 N
+71 N
+72 N
+73 Y Black four-point shape among green leaves
+74 N
+75 N
+76 N
+77 N
+78 N
+79 Y Pale four-point silhouette on green background
+80 N
+81 N
+82 N
+83 N
+84 N
+85 N
+86 Y Pale four-tip shape beside column on tiled floor
+87 N
+88 Y White four-point silhouette on wood beside chopsticks
+89 N
+90 Y Dark four-point silhouette amid green leaves
+91 N
+92 N
+93 N
+94 N
+95 N
+96 N
+97 N
+98 N

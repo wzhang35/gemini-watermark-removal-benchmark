@@ -1,0 +1,98 @@
+1 N
+2 F Pale yellow sparkle beside the text
+3 NP Smooth brown patch interrupts pavement grain
+4 N
+5 NP Smooth blue blotch interrupts fabric grain
+6 FP White sparkle below chopsticks and separate dark star-shaped stain on tray
+7 F Gray sparkle across crust edge
+8 F Hollow four-point outline on green
+9 N
+10 F White sparkle below chopsticks
+11 T Upper curved point on black
+12 N
+13 F Thin outline with dark top and pale lower points
+14 N
+15 T Faint curved lower tip in snow
+16 F Fine sparkle outline across paving joints
+17 F Dark inverted sparkle over leaves
+18 NS Pale grass blade split into offset segments
+19 F Gray sparkle on black
+20 F Fine hollow sparkle across foot
+21 F Gray four-point outline on both backgrounds
+22 N
+23 N
+24 N
+25 F Pale sparkle across jeans edge
+26 N
+27 N
+28 F Dark and light hollow sparkle on pavement
+29 N
+30 F White sparkle below chopsticks
+31 N
+32 F Solid gray sparkle on white
+33 F Fine four-point outline on wood
+34 NP Green smear across flower pattern
+35 FP Faint sparkle outline on orange and brown smear along black rim
+36 F White sparkle on metal
+37 NP Smoothed patch in speckled stone
+38 NP Small blurred patch in horizontal grain
+39 F Translucent sparkle on rough surface
+40 F Faint four-point outline in wood
+41 F Thin hollow sparkle in grass
+42 F Pale yellow sparkle beside text
+43 N
+44 F Hollow brown sparkle on wood
+45 F Faint white sparkle on cream
+46 F Pink sparkle across red lines
+47 N
+48 N
+49 F Dark hollow sparkle on blue-black
+50 T Thin lower tip below speech balloon
+51 F Blue and black sparkle outline on street
+52 F Pink sparkle crossing red stripes
+53 N
+54 T Faint lower point on asphalt
+55 N
+56 F Pale sparkle over rippled surface
+57 FSP Pale sparkle by column, cut cloak border and separate yellow smear above
+58 F White sparkle on water
+59 N
+60 N
+61 N
+62 F Dark hollow sparkle on blue fabric
+63 T Thin left point just above shelf
+64 F Pale sparkle against green
+65 N
+66 F Inverted black sparkle on foliage
+67 N
+68 F Brown outlined sparkle by letters
+69 N
+70 N
+71 F White sparkle on leg and carpet
+72 N
+73 NP Dark smoothed spot in asphalt grain
+74 N
+75 FS Pale sparkle at column base and interrupted cloak outline above
+76 T Faint inverted bottom tip against black
+77 N
+78 NP Teal smear across orange stripe
+79 N
+80 N
+81 F Dark hollow sparkle on brown
+82 NP Smoothed block across newspaper print
+83 TS Faint left point and bent dark vertical trim
+84 F White sparkle with dark outline on metal
+85 F Dark hollow sparkle on ground
+86 N
+87 N
+88 F White sparkle across bag and label
+89 N
+90 NP Smooth gray patch interrupts metal texture
+91 F Hollow sparkle on bag and shelf
+92 N
+93 NP Blurred blue patch along denim edge
+94 N
+95 T Very faint lower point on white
+96 F Solid gray sparkle on black
+97 N
+98 N

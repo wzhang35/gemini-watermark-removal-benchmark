@@ -80,6 +80,14 @@ class ScoreTests(unittest.TestCase):
             score.validate_method(dict(m, started_at='2026-11-19T10:00:00+08:00',
                                        finished_at='2026-11-19T09:00:00+08:00'), data, cases)
 
+    def test_dataset_links(self):
+        runs, _ = score.load_runs()
+        for folder, meta, _ in runs.values():
+            page = folder.parent.parent / 'README.md'
+            link = f"[Dataset {meta['dataset']}]("
+            target = page.read_text(encoding='utf-8').split(link, 1)[1].split(')', 1)[0]
+            self.assertEqual(score.sha(page.parent / target), meta['dataset_sha256'])
+
     def test_input_comparison(self):
         from io import StringIO
         old = [{'input_sha256': 'x', 'key': ''}]

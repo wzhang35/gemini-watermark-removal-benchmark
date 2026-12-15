@@ -1,0 +1,98 @@
+1 F pale full sparkle over ripples
+2 N
+3 N
+4 F fine dark four-point outline on blue cloth
+5 N
+6 N
+7 N
+8 F gray four-point sparkle on black
+9 F translucent four-point sparkle over water
+10 N
+11 FP white sparkle beside chopsticks and separate dark star-shaped patch under bowl
+12 F white sparkle with dark rim on metal
+13 N
+14 F pale sparkle across denim edge
+15 FP pale sparkle at column base and separate gray smudge by cloak edge
+16 F faint thin sparkle outline in snow
+17 N
+18 N
+19 N
+20 F dark hollow sparkle on black
+21 N
+22 N
+23 F inverted black sparkle on foliage
+24 F pale sparkle across leg and carpet
+25 F full gray sparkle on black
+26 F pale sparkle against green
+27 NP turquoise smear over carpet swirl junction
+28 F outlined sparkle across shelf and chips
+29 N
+30 F faint hollow sparkle on paving
+31 NP smooth dark spot interrupts asphalt grain
+32 N
+33 F light sparkle across red diagonal line
+34 F yellow-white sparkle below picnic blanket
+35 F hollow sparkle on green
+36 F thin sparkle outline on wood
+37 NS horizontal pavement line cut through its right section
+38 F filled gray sparkle on white
+39 N
+40 F small pink sparkle on red stripe
+41 F hollow sparkle on dark floor
+42 F four-point outline on pavement
+43 F dark rim around sparkle beside AI
+44 FP pale sparkle at column base and new gold patch farther up by cloak
+45 F large gray sparkle below crust
+46 F faint sparkle outline against grass
+47 F hollow sparkle over wet street
+48 F four-point dark outline on brown
+49 T faint downward dark tip below crust
+50 N
+51 NP blurred patch in newspaper print above small photo
+52 F pale yellow sparkle below picnic scene
+53 N
+54 F white filled sparkle on cream
+55 FS fine sparkle outline and doubled black trim on orange
+56 N
+57 F white sparkle beside chopstick ends
+58 F pale sparkle on tabletop
+59 N
+60 F hollow four-point outline over ripples
+61 N
+62 N
+63 T light left tip crossing vertical trim
+64 F gray sparkle on black
+65 T very faint upper tip in black foreground
+66 N
+67 F black inverted sparkle over leaves
+68 N
+69 F faint sparkle outline on tabletop
+70 T lower outlined tip beneath speech bubble
+71 N
+72 N
+73 F gold-brown outlined sparkle on wood
+74 N
+75 T faint lower tip on white
+76 F white four-point sparkle on metal
+77 N
+78 F pale filled sparkle below rock
+79 NP smooth gray patch beside dark pavement stain
+80 T faint bottom point in road texture
+81 N
+82 NP smooth dark patch above PM
+83 F faint four-point outline over foot
+84 NP gray blur interrupts scratched metal
+85 F upper and both lateral tips outlined on dark cloth
+86 F three light points on black fabric
+87 N
+88 N
+89 NP smooth blue patch breaks fabric grain
+90 F gray hollow sparkle on white and black
+91 F white sparkle across snack bag and price tag
+92 F gray four-point sparkle on black
+93 N
+94 N
+95 NP yellow smear across lower chip design
+96 N
+97 N
+98 N

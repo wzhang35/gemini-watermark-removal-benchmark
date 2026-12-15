@@ -2,17 +2,17 @@
 
 This protocol measures two visible defects in images with a known four-point watermark. **Can you still see the mark? Did removing it damage nearby content?** Each image earns 0–100 points. Higher is better.
 
-The date identifies the scoring rules. A benchmark records its own test date, input set, methods and results separately.
+The date identifies the scoring rules.
 
 ## What the judge sees
 
-Use the same marked source files for every method. Show the bottom-right **384 × 384 pixels at native resolution**, aligned to the same coordinates before and after processing. For transparent images, show both white and black backgrounds. Count a defect visible on either background once.
+Show the bottom-right **384 × 384 pixels at native resolution**, aligned to the same coordinates before and after processing. For transparent images, show both white and black backgrounds. Count a defect visible on either background once.
 
 The judge has no clean reference. Only visible evidence in the crop counts. The score cannot establish what was under the watermark or whether content elsewhere in the image changed.
 
 ## Blind review
 
-Shuffle and number the crops. Hide filenames, case IDs, method names and earlier judgments. Run each of the two [fixed prompts](judge.json) in three independent contexts, for six contexts in total. The judge records observations and a short visual cue for each positive finding. A [script](score.py) assigns points.
+Shuffle and number the crops. Hide filenames, case IDs, tool names and earlier judgments. Run each of the two [fixed prompts](judge.json) in three independent contexts, for six contexts in total. The judge records observations and a short visual cue for each positive finding. Apply the scoring rules below to those observations.
 
 | Check | Evidence | Code |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ During the paired check, append `S` for new **structural damage**, such as a bro
 | `N` | `T` or `F` | 50 |
 | `N` | `N` | 100 |
 
-Each damage flag deducts half the **original** base points. Two flags reduce the score to zero. A confirmed no-detection response or a crop unchanged across all displayed views scores zero. An unresolved processing error leaves the benchmark incomplete.
+Each damage flag deducts half the **original** base points. Two flags reduce the score to zero. A confirmed no-detection response or a crop unchanged across all displayed views scores zero. An unresolved processing error leaves the assessment incomplete.
 
 Average the three pass scores for each image, then average the image scores with equal weight, including zeros. Round only for display. Report the mean, the number of zero-score images and the number of no-detection responses separately.
 
@@ -44,8 +44,10 @@ Suppose the mark is invisible in the output alone in all three passes. In the pa
 
 ## Repeatability
 
+Small differences in scores may reflect variation across AI judgments and should be interpreted with caution.
+
 Mix eight unchanged marked inputs into each review queue as controls. Require at least seven detections in **each** queue. If there are fewer than eight distinct marked inputs with outputs, use all of them and require every control to be detected. A detection is `Y` in the solo check or `T` or `F` in the paired check. Investigate a failed check before accepting a batch. Exclude controls from the score.
 
-Record the protocol revision, judge specification, input and output file hashes, displayed crop hashes, and per-pass observations. Reuse a judgment only for the same input, output, views and scoring rules. A fresh review may differ even when the images are identical. Keep repeat assessments separate from the original scores.
+Record the protocol revision, judge specification, input and output file hashes, displayed crop hashes, and per-pass observations. Reuse a judgment only for the same input, output, views and scoring rules. Keep repeat assessments separate from the original scores.
 
 The [judge specification](judge.json) fixes the prompts, queue ordering and model family. The exact model snapshot and sampling parameters are unavailable.

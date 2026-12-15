@@ -6,6 +6,7 @@ from datetime import date, datetime, timedelta
 from hashlib import sha256
 from io import StringIO
 import json
+import os
 from pathlib import Path
 import re
 from statistics import mean
@@ -252,12 +253,16 @@ def report(runs, cache, write, selected=None):
                   'zero scores', zeros, 'no detection', missing)
         render(folder / 'scores.csv', as_csv(results), write)
         link = f'runs/{name}'
+        manifest = next(base / 'datasets' / f"{meta['dataset']}.csv"
+                        for base in (ROOT, ROOT / 'archive')
+                        if (base / 'datasets' / f"{meta['dataset']}.csv").is_file())
+        dataset_link = Path(os.path.relpath(manifest, folder.parent.parent)).as_posix()
         table = []
         if folder.parent.parent != ROOT:
             table.extend([f"### {meta['dataset']} · {date_span(meta)}", ''])
         table.extend(['| Method | Score / 100 ↑ | Zero-score images ↓ | No detection ↓ |',
                       '| --- | ---: | ---: | ---: |', *[line for _, line in sorted(lines)], '',
-                      f"[Dataset {meta['dataset']}](datasets/{meta['dataset']}.csv) · "
+                      f"[Dataset {meta['dataset']}]({dataset_link}) · "
                       f'[Run details]({link}/run.json) · [Per-image scores]({link}/scores.csv) · '
                       f'[Tool responses]({link}/results.csv)'])
         boards[folder.parent.parent].append('\n'.join(table))

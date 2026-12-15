@@ -1,0 +1,98 @@
+1 N
+2 N
+3 N
+4 F pale sparkle across red lines
+5 N
+6 FS fine dark sparkle outline and kink in black rim
+7 F large gray sparkle below crust
+8 N
+9 F white sparkle crossing denim edge
+10 F pale sparkle with dark upper curves
+11 N
+12 N
+13 F hollow sparkle on pavement
+14 F thin four-point contour among grasses
+15 NP smooth oval interrupts blue fabric grain
+16 F white sparkle over shelf label
+17 N
+18 F dark four-tip contour on sleeve
+19 F pale sparkle straddles leg and rug
+20 N
+21 N
+22 F dark outlined sparkle on brown
+23 N
+24 F small white sparkle beside chopsticks
+25 T faint pointed lower contour beneath bubble
+26 NP smooth gray blotch interrupts scratched metal
+27 T faint curved edges meet at left tip on foot
+28 F hollow sparkle on green
+29 N
+30 N
+31 T very dark bottom point below crust
+32 N
+33 F white sparkle on tabletop
+34 N
+35 F pale yellow sparkle below picnic mat
+36 N
+37 F four-point outline over ripples
+38 FP white sparkle by chopsticks and separate dark patch under bowl
+39 T faint pointed lower outline in snow
+40 N
+41 N
+42 F solid pale sparkle on green
+43 F translucent sparkle on ripples
+44 F white sparkle below rock
+45 TS left point across door frame and bent tan trim edge
+46 F dark four-point outline on brown
+47 N
+48 F outlined sparkle over shelf tag
+49 N
+50 N
+51 N
+52 F gray sparkle on black background
+53 F small pink sparkle on speed lines
+54 N
+55 T very faint bottom point on white
+56 F black inverted sparkle over foliage
+57 F thin sparkle outline crossing paving joint
+58 N
+59 F black four-point outline against dark background
+60 F fine pale sparkle contour on wood
+61 N
+62 F gray sparkle on white background
+63 F gray sparkle on black background
+64 F inverted black sparkle among leaves
+65 F dark outlined sparkle on ground
+66 N
+67 F hollow sparkle on both backgrounds
+68 N
+69 N
+70 N
+71 F sharp sparkle outline on sunlit ground
+72 F solid white sparkle on metal
+73 N
+74 NP blue-green smear breaks orange carpet stripe
+75 F pale sparkle on yellow below mat
+76 F translucent sparkle on water
+77 N
+78 N
+79 FP pale sparkle beside column and separate amber patch above near cloak
+80 N
+81 N
+82 F faint four-point contour on tabletop
+83 NP smooth dark patch interrupts asphalt grain
+84 NP blurred rectangular area across newspaper columns
+85 N
+86 T bright curves meet at upper tip on black
+87 NP smooth brown blotch interrupts grain and thin floor line
+88 FS pale sparkle at column and break in cloak outline above
+89 N
+90 N
+91 N
+92 N
+93 N
+94 N
+95 F pale white sparkle against ivory
+96 F gold outlined sparkle on wood
+97 N
+98 N

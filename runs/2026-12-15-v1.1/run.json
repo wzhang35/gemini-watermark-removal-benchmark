@@ -1,0 +1,49 @@
+{
+  "run_id": "2026-12-15-v1.1",
+  "dataset": "v1.1",
+  "dataset_sha256": "0474ca87260ac08f06f7cbc61dac2f4ddfb7bbf7145bd56647e14d2b9e852354",
+  "tested_on": "2026-12-15",
+  "last_test_date": "2026-12-15",
+  "methods": [
+    {
+      "method": "GemClean",
+      "tested_on": "2026-12-15",
+      "last_test_date": "2026-12-15",
+      "interface": "public web UI",
+      "url": "https://gemclean.app/",
+      "notes": "The GemClean team tested its own public site one image at a time using PNG export. The two transparent inputs used browser processing. Internal traffic labels excluded these checks from public usage metrics."
+    },
+    {
+      "method": "geminiwatermark.io",
+      "tested_on": "2026-12-15",
+      "last_test_date": "2026-12-15",
+      "interface": "public web UI",
+      "url": "https://geminiwatermark.io/",
+      "notes": "One single-image download and 49 images from batch ZIP downloads. We retried interrupted requests after browser verification or timeouts."
+    },
+    {
+      "method": "geminiwatermarkremover.io",
+      "tested_on": "2026-12-15",
+      "last_test_date": "2026-12-15",
+      "interface": "public web UI",
+      "url": "https://geminiwatermarkremover.io/",
+      "notes": "Single-image downloads through the public website."
+    },
+    {
+      "method": "gradually.ai",
+      "tested_on": "2026-12-15",
+      "last_test_date": "2026-12-15",
+      "interface": "public web UI",
+      "url": "https://www.gradually.ai/en/gemini-watermark-remover/",
+      "notes": "Single-image workflow. The latest visible changelog entry was v1.3.0. We recorded explicit no-detection messages separately."
+    }
+  ],
+  "results_sha256": "a36d877a790b475888cbef36150c04a905b8bbb254fc773ea9794f03cc4b91f2",
+  "evaluation_protocol": {
+    "date": "2026-12-12",
+    "commit": "31a6da50fd177e400dee833e07f70e2e629c6ed7",
+    "judge_sha256": "20a10709dc823bde789ca37591b4549fd9e968bd4e50e9e410582a6b7f2c2e52",
+    "language_model": "GPT 6.3 Astra"
+  },
+  "review_notes": "An initial paired review presented crops separately and failed the control check (1/8, 0/8, 5/8). We excluded all three paired passes and repeated them in fresh contexts with the same prompts and queue, displaying the input and output side by side at native resolution. All three solo passes met the threshold on the first attempt."
+}

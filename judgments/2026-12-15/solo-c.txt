@@ -1,0 +1,98 @@
+1 N
+2 Y Dark four-tip outline on brown
+3 Y White four-point silhouette on wood
+4 Y Black four-tip contour on gray floor
+5 Y White four-tip star on blue water
+6 Y Near-black four-point silhouette against dark backdrop
+7 Y Black four-tip shape among green leaves
+8 N
+9 Y Light yellow four-point star on yellow panel
+10 N
+11 Y Thin four-point outline across chip bag and shelf
+12 N
+13 N
+14 N
+15 Y Dark four-point silhouette in foliage
+16 N
+17 N
+18 Y White four-point star on gray metal
+19 N
+20 Y Fine brown four-tip outline on wood
+21 N
+22 Y Faint pale four-tip contour on paving tiles
+23 N
+24 Y Small pale four-point star on red stripes
+25 N
+26 Y Four-point outline on sunlit brown pavement
+27 N
+28 N
+29 N
+30 N
+31 N
+32 N
+33 N
+34 N
+35 N
+36 Y Light gray four-point star against green bushes
+37 Y Large gray four-point silhouette on black beneath crust
+38 N
+39 Y Small pale four-point star on red lines
+40 N
+41 N
+42 N
+43 Y Thin dark four-tip outline on brown
+44 Y Translucent four-point star on rippling water
+45 N
+46 N
+47 N
+48 N
+49 Y Fine four-tip outline on blue and pink reflections
+50 N
+51 Y Gray four-point star on black
+52 N
+53 N
+54 Y Fine pale four-tip outline on blurred grass
+55 N
+56 Y Upper and both side tips joined by pale curves on black fabric
+57 Y Dark four-tip outline on glinting water
+58 N
+59 N
+60 N
+61 N
+62 Y White four-point star over leg and carpet
+63 Y Pale four-point star on textured water
+64 N
+65 Y White four-tip sparkle by column base
+66 Y White four-point star on off-white background
+67 N
+68 Y Pale four-tip star across snack bag and shelf
+69 N
+70 N
+71 Y White four-point star on wooden table
+72 N
+73 N
+74 Y Gray four-tip silhouette on black
+75 N
+76 N
+77 Y Pale four-point shape on stone beside column
+78 N
+79 Y Pale yellow four-point star on yellow panel
+80 N
+81 N
+82 Y Gray four-tip outline on white and black
+83 N
+84 Y White four-point star across denim and floor
+85 Y Thin light four-tip outline on green bushes
+86 N
+87 N
+88 N
+89 Y Fine dark four-point outline on blue fabric
+90 Y White four-point silhouette on gray metal
+91 N
+92 Y Gray four-point star on white
+93 N
+94 N
+95 N
+96 Y Small white four-tip star on wooden table
+97 N
+98 N

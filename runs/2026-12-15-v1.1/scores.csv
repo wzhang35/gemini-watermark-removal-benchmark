@@ -1,0 +1,201 @@
+method,case_id,rule,score,batch,a,b,c
+GemClean,p002,judged,100.00,2026-12-15,9 N / 80 N,7 N / 73 N,31 N / 18 N
+GemClean,p007,judged,100.00,2026-12-15,6 N / 72 N,6 N / 69 N,33 N / 98 N
+GemClean,p010,judged,100.00,2026-12-15,36 N / 14 N,98 N / 97 N,48 N / 17 N
+GemClean,p012,judged,100.00,2026-12-15,3 N / 24 N,47 N / 93 N,95 N / 72 N
+GemClean,p016,judged,100.00,2026-12-15,84 N / 86 N,3 N / 41 N,41 N / 66 N
+GemClean,p017,judged,50.00,2026-12-15,65 N / 3 NP,94 N / 87 NP,21 N / 37 NS
+GemClean,p024,judged,100.00,2026-12-15,55 N / 43 N,65 N / 90 N,53 N / 81 N
+GemClean,p027,judged,66.67,2026-12-15,25 N / 63 T,89 N / 61 N,93 N / 95 NP
+GemClean,p028,judged,100.00,2026-12-15,54 N / 60 N,42 N / 68 N,83 N / 77 N
+GemClean,p035,judged,100.00,2026-12-15,93 N / 89 N,40 N / 40 N,34 N / 10 N
+GemClean,p036,judged,50.00,2026-12-15,38 N / 73 NP,71 N / 83 NP,61 N / 31 NP
+GemClean,p041,judged,100.00,2026-12-15,18 N / 69 N,24 N / 11 N,67 N / 22 N
+GemClean,p042,judged,83.33,2026-12-15,29 N / 29 N,11 N / 89 N,45 N / 65 T
+GemClean,p044,judged,83.33,2026-12-15,98 N / 37 NP,20 N / 17 N,86 N / 32 N
+GemClean,p045,judged,83.33,2026-12-15,10 N / 4 N,77 N / 70 N,28 N / 79 NP
+GemClean,p047,judged,100.00,2026-12-15,39 N / 61 N,97 N / 77 N,52 N / 21 N
+GemClean,p048,judged,83.33,2026-12-15,31 N / 70 N,83 N / 66 N,14 N / 86 F
+GemClean,p049,judged,83.33,2026-12-15,89 N / 18 NS,50 N / 5 N,58 N / 2 N
+GemClean,p054,judged,100.00,2026-12-15,95 N / 47 N,56 N / 85 N,32 N / 62 N
+GemClean,p055,judged,100.00,2026-12-15,22 N / 23 N,81 N / 12 N,64 N / 3 N
+GemClean,p056,judged,50.00,2026-12-15,13 N / 5 NP,16 N / 15 NP,40 N / 89 NP
+GemClean,p057,judged,33.33,2026-12-15,85 N / 83 TS,33 N / 45 TS,69 N / 63 T
+GemClean,p060,judged,50.00,2026-12-15,59 N / 90 NP,96 N / 26 NP,35 N / 84 NP
+GemClean,p062,judged,83.33,2026-12-15,34 N / 34 NP,75 N / 78 N,47 N / 97 N
+GemClean,p064,judged,83.33,2026-12-15,81 N / 93 NP,67 N / 3 N,97 N / 19 N
+GemClean,p068,judged,83.33,2026-12-15,44 N / 59 N,91 N / 49 N,60 N / 82 NP
+GemClean,p069,judged,100.00,2026-12-15,17 N / 26 N,58 N / 23 N,87 N / 74 N
+GemClean,p070,judged,50.00,2026-12-15,27 N / 76 T,21 N / 31 T,42 N / 49 T
+GemClean,p071,judged,100.00,2026-12-15,96 N / 77 N,93 N / 8 N,10 N / 53 N
+GemClean,p085,judged,100.00,2026-12-15,23 N / 92 N,5 N / 20 N,25 N / 59 N
+GemClean,p086,judged,100.00,2026-12-15,50 N / 65 N,87 N / 51 N,12 N / 94 N
+GemClean,p087,judged,100.00,2026-12-15,62 N / 94 N,17 N / 47 N,94 N / 13 N
+GemClean,p088,judged,50.00,2026-12-15,87 N / 82 NP,62 N / 84 NP,29 N / 51 NP
+GemClean,p089,judged,100.00,2026-12-15,47 N / 22 N,85 N / 54 N,78 N / 7 N
+GemClean,p090,judged,100.00,2026-12-15,40 N / 87 N,4 N / 91 N,13 N / 5 N
+GemClean,p094,judged,100.00,2026-12-15,20 N / 97 N,28 N / 81 N,98 N / 56 N
+GemClean,p097,judged,100.00,2026-12-15,60 N / 9 N,57 N / 98 N,81 N / 93 N
+GemClean,p098,judged,100.00,2026-12-15,32 N / 53 N,44 N / 58 N,70 N / 6 N
+GemClean,p099,judged,100.00,2026-12-15,97 N / 31 N,70 N / 2 N,75 N / 50 N
+GemClean,p100,judged,50.00,2026-12-15,63 N / 78 NP,14 N / 74 NP,50 N / 27 NP
+GemClean,coffee,judged,100.00,2026-12-15,77 N / 27 N,80 N / 21 N,76 N / 39 N
+GemClean,opaque-shoe,judged,100.00,2026-12-15,48 N / 48 N,78 N / 92 N,46 N / 68 N
+GemClean,kora-cutout,judged,83.33,2026-12-15,51 N / 12 N,72 N / 34 N,27 N / 92 F
+GemClean,logo,judged,83.33,2026-12-15,49 N / 67 N,49 N / 1 N,91 N / 64 F
+GemClean,korea-bomb-00,judged,100.00,2026-12-15,88 N / 1 N,46 N / 36 N,88 N / 88 N
+GemClean,korea-bomb-01,judged,100.00,2026-12-15,4 N / 98 N,27 N / 29 N,72 N / 29 N
+GemClean,korea-bomb-02,judged,100.00,2026-12-15,41 N / 74 N,26 N / 30 N,16 N / 87 N
+GemClean,korea-food-00,judged,83.33,2026-12-15,43 N / 38 NP,82 N / 80 N,17 N / 61 N
+GemClean,banana-laptop,judged,100.00,2026-12-15,58 N / 55 N,10 N / 50 N,1 N / 71 N
+GemClean,market-poster,judged,100.00,2026-12-15,28 N / 79 N,2 N / 94 N,23 N / 96 N
+geminiwatermark.io,p002,judged,100.00,2026-12-12,143 N / 49 N,11 N / 16 N,20 N / 98 N
+geminiwatermark.io,p007,judged,0.00,2026-12-12,139 Y / 123 F,33 Y / 17 F,156 Y / 104 F
+geminiwatermark.io,p010,judged,100.00,2026-12-12,73 N / 18 N,66 N / 25 N,104 N / 12 N
+geminiwatermark.io,p012,judged,0.00,2026-12-12,60 Y / 141 F,156 Y / 97 F,128 Y / 38 F
+geminiwatermark.io,p016,judged,0.00,2026-12-12,148 Y / 6 F,84 Y / 143 T,133 Y / 105 F
+geminiwatermark.io,p017,judged,0.00,2026-12-12,32 Y / 149 F,143 Y / 80 F,65 Y / 128 F
+geminiwatermark.io,p024,judged,0.00,2026-12-12,94 Y / 124 F,16 Y / 95 F,29 Y / 16 F
+geminiwatermark.io,p027,judged,33.33,2026-12-12,61 Y / 8 T,44 N / 132 T,140 N / 149 F
+geminiwatermark.io,p028,judged,41.67,2026-12-12,147 N / 146 T,120 N / 122 TS,32 N / 53 NS
+geminiwatermark.io,p035,judged,50.00,2026-12-12,54 N / 12 F,2 N / 72 T,75 N / 102 T
+geminiwatermark.io,p036,judged,33.33,2026-12-12,84 N / 33 F,46 N / 109 F,93 Y / 71 F
+geminiwatermark.io,p041,judged,0.00,2026-12-12,90 Y / 9 F,142 Y / 48 F,19 Y / 87 F
+geminiwatermark.io,p042,judged,66.67,2026-12-12,17 N / 22 F,77 N / 77 T,50 N / 57 N
+geminiwatermark.io,p044,judged,100.00,2026-12-12,128 N / 71 N,17 N / 33 N,155 N / 73 N
+geminiwatermark.io,p045,judged,66.67,2026-12-12,119 N / 125 F,15 N / 110 F,76 N / 11 N
+geminiwatermark.io,p047,judged,0.00,2026-12-12,83 Y / 93 F,51 Y / 47 F,63 Y / 90 F
+geminiwatermark.io,p048,judged,16.67,2026-12-12,138 Y / 120 T,39 Y / 30 T,48 N / 156 T
+geminiwatermark.io,p049,judged,16.67,2026-12-12,20 N / 106 F,62 Y / 88 F,30 Y / 79 T
+geminiwatermark.io,p054,judged,83.33,2026-12-12,118 N / 39 T,136 N / 40 N,118 N / 75 N
+geminiwatermark.io,p055,judged,16.67,2026-12-12,85 N / 144 F,89 Y / 133 F,102 Y / 50 T
+geminiwatermark.io,p056,judged,50.00,2026-12-12,10 N / 54 F,108 N / 61 N,100 Y / 36 T
+geminiwatermark.io,p057,judged,0.00,2026-12-12,107 Y / 4 F,31 Y / 42 F,85 Y / 93 FS
+geminiwatermark.io,p060,judged,0.00,2026-12-12,14 Y / 15 F,64 Y / 63 F,132 Y / 13 F
+geminiwatermark.io,p062,judged,50.00,2026-12-12,36 N / 75 T,121 N / 131 T,103 N / 134 T
+geminiwatermark.io,p064,judged,50.00,2026-12-12,65 N / 145 T,32 N / 138 T,110 N / 23 T
+geminiwatermark.io,p068,judged,66.67,2026-12-12,79 N / 26 F,54 N / 100 T,72 N / 14 N
+geminiwatermark.io,p069,judged,50.00,2026-12-12,123 N / 67 F,9 N / 32 T,52 N / 52 T
+geminiwatermark.io,p070,judged,66.67,2026-12-12,51 N / 72 F,38 N / 37 NP,108 N / 7 N
+geminiwatermark.io,p071,judged,50.00,2026-12-12,38 N / 61 F,107 N / 107 NP,62 N / 45 NP
+geminiwatermark.io,p085,judged,0.00,2026-12-12,49 Y / 34 F,58 Y / 59 F,49 Y / 84 F
+geminiwatermark.io,p086,judged,50.00,2026-12-12,133 N / 118 F,45 N / 99 T,59 N / 116 T
+geminiwatermark.io,p087,judged,50.00,2026-12-12,88 N / 151 T,37 N / 113 T,101 N / 152 T
+geminiwatermark.io,p088,judged,0.00,2026-12-12,39 Y / 80 F,104 Y / 41 F,112 Y / 109 F
+geminiwatermark.io,p089,judged,83.33,2026-12-12,76 N / 150 T,19 N / 148 N,33 N / 118 N
+geminiwatermark.io,p090,judged,66.67,2026-12-12,140 N / 109 T,81 N / 66 N,97 N / 97 T
+geminiwatermark.io,p094,judged,0.00,2026-12-12,23 Y / 52 F,112 Y / 96 F,44 Y / 135 F
+geminiwatermark.io,p097,judged,33.33,2026-12-12,44 N / 130 T,123 N / 44 TP,47 N / 137 TS
+geminiwatermark.io,p098,judged,0.00,2026-12-12,117 Y / 21 F,13 Y / 6 F,94 Y / 55 F
+geminiwatermark.io,p099,judged,0.00,2026-12-12,99 Y / 99 FS,140 Y / 50 FS,114 Y / 94 FS
+geminiwatermark.io,p100,judged,66.67,2026-12-12,96 N / 58 T,48 N / 64 T,153 N / 54 N
+geminiwatermark.io,coffee,judged,50.00,2026-12-15,46 N / 40 F,36 N / 82 F,30 N / 69 F
+geminiwatermark.io,opaque-shoe,judged,0.00,2026-12-15,26 Y / 56 F,53 Y / 43 F,63 Y / 1 F
+geminiwatermark.io,kora-cutout,judged,0.00,2026-12-15,52 Y / 19 F,38 Y / 52 F,51 Y / 8 F
+geminiwatermark.io,logo,identical_views,0.00,2026-12-15,74 Y / 96 F,30 Y / 63 F,74 Y / 25 F
+geminiwatermark.io,korea-bomb-00,judged,0.00,2026-12-15,82 Y / 46 F,32 Y / 53 F,39 Y / 40 F
+geminiwatermark.io,korea-bomb-01,judged,0.00,2026-12-15,19 Y / 75 FS,18 Y / 88 FS,77 Y / 15 FP
+geminiwatermark.io,korea-bomb-02,judged,0.00,2026-12-15,15 Y / 17 F,90 Y / 64 F,15 Y / 23 F
+geminiwatermark.io,korea-food-00,judged,0.00,2026-12-15,21 Y / 10 F,22 Y / 24 F,3 Y / 58 F
+geminiwatermark.io,banana-laptop,judged,0.00,2026-12-15,61 Y / 68 F,45 Y / 22 F,2 Y / 43 F
+geminiwatermark.io,market-poster,judged,0.00,2026-12-15,12 Y / 2 F,48 Y / 75 F,9 Y / 52 F
+geminiwatermarkremover.io,p002,judged,50.00,2026-12-15,33 N / 95 T,9 N / 55 T,59 N / 75 T
+geminiwatermarkremover.io,p007,judged,0.00,2026-12-12,15 Y / 114 F,113 Y / 139 F,69 Y / 141 F
+geminiwatermarkremover.io,p010,judged,83.33,2026-12-12,134 N / 108 T,151 N / 129 N,126 N / 115 N
+geminiwatermarkremover.io,p012,judged,0.00,2026-12-15,45 Y / 8 F,19 Y / 28 F,85 Y / 35 F
+geminiwatermarkremover.io,p016,judged,0.00,2026-12-12,115 Y / 13 F,103 Y / 68 F,45 Y / 60 F
+geminiwatermarkremover.io,p017,judged,0.00,2026-12-15,92 Y / 28 F,8 Y / 71 F,26 Y / 42 F
+geminiwatermarkremover.io,p024,judged,0.00,2026-12-15,1 Y / 85 F,37 Y / 65 F,4 Y / 41 F
+geminiwatermarkremover.io,p027,judged,0.00,2026-12-15,67 Y / 91 F,35 Y / 48 F,11 Y / 28 F
+geminiwatermarkremover.io,p028,judged,41.67,2026-12-12,12 N / 113 T,141 N / 28 TS,23 N / 15 NS
+geminiwatermarkremover.io,p035,judged,50.00,2026-12-15,78 N / 20 F,95 N / 27 T,19 N / 83 F
+geminiwatermarkremover.io,p036,judged,66.67,2026-12-15,7 N / 54 T,74 N / 32 N,73 N / 80 T
+geminiwatermarkremover.io,p041,judged,0.00,2026-12-12,46 Y / 5 F,128 Y / 56 F,130 Y / 101 F
+geminiwatermarkremover.io,p042,judged,66.67,2026-12-12,135 N / 40 F,130 N / 151 T,95 N / 99 N
+geminiwatermarkremover.io,p044,judged,83.33,2026-12-12,103 N / 88 T,149 N / 85 N,89 N / 122 N
+geminiwatermarkremover.io,p045,judged,33.33,2026-12-12,64 Y / 121 F,80 N / 92 F,148 N / 66 T
+geminiwatermarkremover.io,p047,judged,0.00,2026-12-12,95 Y / 90 F,36 Y / 111 F,4 Y / 39 F
+geminiwatermarkremover.io,p048,judged,0.00,2026-12-15,73 Y / 11 T,23 Y / 86 T,56 Y / 85 F
+geminiwatermarkremover.io,p049,judged,0.00,2026-12-15,71 Y / 41 F,31 Y / 14 F,54 Y / 46 F
+geminiwatermarkremover.io,p054,judged,50.00,2026-12-15,5 N / 15 T,84 N / 39 T,38 N / 16 F
+geminiwatermarkremover.io,p055,judged,16.67,2026-12-12,26 N / 65 F,155 Y / 54 F,58 Y / 85 T
+geminiwatermarkremover.io,p056,judged,16.67,2026-12-15,80 Y / 62 F,1 N / 18 F,89 Y / 4 F
+geminiwatermarkremover.io,p057,judged,0.00,2026-12-12,58 Y / 152 F,146 Y / 87 F,57 Y / 20 FS
+geminiwatermarkremover.io,p060,judged,0.00,2026-12-15,35 Y / 84 F,61 Y / 10 F,18 Y / 12 F
+geminiwatermarkremover.io,p062,judged,50.00,2026-12-12,28 N / 63 F,87 N / 90 T,149 N / 46 T
+geminiwatermarkremover.io,p064,judged,50.00,2026-12-12,41 N / 92 T,40 N / 12 T,15 N / 26 T
+geminiwatermarkremover.io,p068,judged,50.00,2026-12-12,27 N / 102 F,126 N / 112 T,143 N / 144 T
+geminiwatermarkremover.io,p069,judged,50.00,2026-12-12,59 N / 11 F,101 N / 39 T,141 N / 139 T
+geminiwatermarkremover.io,p070,judged,66.67,2026-12-12,71 N / 134 F,144 N / 67 NP,17 N / 56 N
+geminiwatermarkremover.io,p071,judged,50.00,2026-12-12,30 N / 122 F,127 N / 1 NP,135 N / 24 NP
+geminiwatermarkremover.io,p085,identical_views,0.00,2026-12-12,156 Y / 47 F,92 Y / 31 F,122 Y / 126 F
+geminiwatermarkremover.io,p086,judged,0.00,2026-12-12,40 Y / 44 F,119 Y / 22 F,111 Y / 121 F
+geminiwatermarkremover.io,p087,judged,50.00,2026-12-15,42 N / 50 T,64 N / 25 T,8 N / 70 T
+geminiwatermarkremover.io,p088,judged,0.00,2026-12-12,120 Y / 28 F,139 Y / 147 F,13 Y / 62 F
+geminiwatermarkremover.io,p089,judged,83.33,2026-12-12,122 N / 83 T,60 N / 153 N,11 N / 153 N
+geminiwatermarkremover.io,p090,judged,33.33,2026-12-15,37 N / 16 F,76 N / 57 F,22 Y / 30 F
+geminiwatermarkremover.io,p094,judged,0.00,2026-12-12,109 Y / 156 F,88 Y / 3 F,92 Y / 132 F
+geminiwatermarkremover.io,p097,judged,25.00,2026-12-15,75 N / 35 FP,52 N / 6 FS,55 N / 55 FS
+geminiwatermarkremover.io,p098,judged,0.00,2026-12-15,8 Y / 49 F,54 Y / 59 F,6 Y / 20 F
+geminiwatermarkremover.io,p099,judged,0.00,2026-12-15,24 Y / 51 F,12 Y / 13 F,49 Y / 47 F
+geminiwatermarkremover.io,p100,judged,50.00,2026-12-12,155 N / 62 T,50 N / 141 T,1 N / 30 T
+geminiwatermarkremover.io,coffee,judged,50.00,2026-12-15,64 N / 33 F,92 N / 60 F,80 N / 36 F
+geminiwatermarkremover.io,opaque-shoe,identical_views,0.00,2026-12-15,79 Y / 39 F,66 Y / 76 F,44 Y / 9 F
+geminiwatermarkremover.io,kora-cutout,judged,0.00,2026-12-15,57 Y / 21 F,51 Y / 67 F,82 Y / 90 F
+geminiwatermarkremover.io,logo,judged,0.00,2026-12-15,94 Y / 32 F,39 Y / 62 F,92 Y / 38 F
+geminiwatermarkremover.io,korea-bomb-00,identical_views,0.00,2026-12-15,11 Y / 52 F,68 Y / 4 F,24 Y / 33 F
+geminiwatermarkremover.io,korea-bomb-01,judged,0.00,2026-12-15,66 Y / 57 FSP,86 Y / 79 FP,65 Y / 44 FP
+geminiwatermarkremover.io,korea-bomb-02,judged,0.00,2026-12-15,14 Y / 66 F,73 Y / 56 F,7 Y / 67 F
+geminiwatermarkremover.io,korea-food-00,judged,0.00,2026-12-15,2 Y / 30 F,60 Y / 33 F,96 Y / 57 F
+geminiwatermarkremover.io,banana-laptop,judged,0.00,2026-12-15,16 Y / 81 F,29 Y / 46 F,43 Y / 48 F
+geminiwatermarkremover.io,market-poster,judged,0.00,2026-12-15,56 Y / 42 F,41 Y / 35 F,79 Y / 34 F
+gradually.ai,p002,judged,100.00,2026-12-12,146 N / 129 N,20 N / 102 N,43 N / 78 N
+gradually.ai,p007,no_detection,0.00,,,,
+gradually.ai,p010,judged,50.00,2026-12-12,7 N / 84 F,67 N / 76 F,138 N / 154 F
+gradually.ai,p012,judged,0.00,2026-12-12,129 Y / 2 F,95 Y / 2 F,96 Y / 44 F
+gradually.ai,p016,judged,0.00,2026-12-12,75 Y / 19 F,22 Y / 134 F,107 Y / 76 F
+gradually.ai,p017,no_detection,0.00,,,,
+gradually.ai,p024,no_detection,0.00,,,,
+gradually.ai,p027,judged,0.00,2026-12-12,1 Y / 127 F,134 Y / 125 F,67 Y / 138 F
+gradually.ai,p028,judged,66.67,2026-12-12,62 N / 69 T,1 N / 93 NP,40 N / 33 N
+gradually.ai,p035,judged,0.00,2026-12-12,102 Y / 140 F,25 Y / 79 F,10 Y / 47 F
+gradually.ai,p036,no_detection,0.00,,,,
+gradually.ai,p041,judged,0.00,2026-12-12,29 Y / 3 F,47 Y / 89 F,136 Y / 77 F
+gradually.ai,p042,no_detection,0.00,,,,
+gradually.ai,p044,judged,50.00,2026-12-12,131 N / 74 T,24 N / 51 T,87 N / 123 T
+gradually.ai,p045,no_detection,0.00,,,,
+gradually.ai,p047,no_detection,0.00,,,,
+gradually.ai,p048,no_detection,0.00,,,,
+gradually.ai,p049,judged,0.00,2026-12-12,9 Y / 55 F,131 Y / 49 F,113 Y / 91 F
+gradually.ai,p054,judged,33.33,2026-12-12,5 N / 89 T,8 N / 78 T,152 Y / 59 T
+gradually.ai,p055,judged,0.00,2026-12-12,56 Y / 36 F,28 Y / 128 F,142 Y / 72 F
+gradually.ai,p056,no_detection,0.00,,,,
+gradually.ai,p057,judged,0.00,2026-12-12,2 Y / 70 F,96 Y / 52 F,144 Y / 41 F
+gradually.ai,p060,judged,0.00,2026-12-12,153 Y / 73 F,115 Y / 114 F,24 Y / 10 F
+gradually.ai,p062,judged,50.00,2026-12-12,81 N / 132 F,154 N / 152 F,125 N / 155 T
+gradually.ai,p064,judged,50.00,2026-12-12,50 N / 48 T,118 N / 136 T,54 N / 103 T
+gradually.ai,p068,judged,50.00,2026-12-12,45 N / 117 F,145 N / 55 T,73 N / 21 T
+gradually.ai,p069,judged,0.00,2026-12-12,31 Y / 24 F,91 Y / 146 F,36 Y / 69 F
+gradually.ai,p070,judged,50.00,2026-12-12,67 N / 133 F,116 N / 58 T,56 N / 35 T
+gradually.ai,p071,judged,50.00,2026-12-12,124 N / 116 F,137 N / 71 F,84 N / 82 T
+gradually.ai,p085,judged,0.00,2026-12-12,93 Y / 56 F,97 Y / 20 F,150 Y / 127 F
+gradually.ai,p086,judged,0.00,2026-12-12,19 Y / 20 F,5 Y / 124 F,90 Y / 17 F
+gradually.ai,p087,no_detection,0.00,,,,
+gradually.ai,p088,judged,0.00,2026-12-12,53 Y / 126 F,135 Y / 21 F,34 Y / 81 F
+gradually.ai,p089,judged,50.00,2026-12-12,48 N / 111 F,43 N / 108 T,42 N / 106 T
+gradually.ai,p090,judged,0.00,2026-12-12,47 Y / 38 F,14 Y / 36 F,116 Y / 136 F
+gradually.ai,p094,no_detection,0.00,,,,
+gradually.ai,p097,judged,0.00,2026-12-12,69 Y / 23 F,57 Y / 4 F,134 Y / 108 F
+gradually.ai,p098,no_detection,0.00,,,,
+gradually.ai,p099,judged,0.00,2026-12-12,13 Y / 51 FP,148 Y / 140 FP,46 Y / 92 FP
+gradually.ai,p100,judged,50.00,2026-12-12,68 N / 155 F,72 N / 137 F,86 N / 5 T
+gradually.ai,coffee,judged,0.00,2026-12-15,53 Y / 44 F,63 Y / 96 F,20 Y / 73 F
+gradually.ai,opaque-shoe,judged,33.33,2026-12-15,30 N / 13 F,34 N / 37 F,57 Y / 60 F
+gradually.ai,kora-cutout,no_detection,0.00,,,,
+gradually.ai,logo,no_detection,0.00,,,,
+gradually.ai,korea-bomb-00,no_detection,0.00,,,,
+gradually.ai,korea-bomb-01,no_detection,0.00,,,,
+gradually.ai,korea-bomb-02,no_detection,0.00,,,,
+gradually.ai,korea-food-00,judged,0.00,2026-12-15,69 Y / 6 FP,88 Y / 38 FP,71 Y / 11 FP
+gradually.ai,banana-laptop,no_detection,0.00,,,,
+gradually.ai,market-poster,no_detection,0.00,,,,
