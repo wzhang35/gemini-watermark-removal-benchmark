@@ -2,6 +2,8 @@
 
 How well can a tool remove the Gemini sparkle without damaging nearby details? The GemClean team compares tools on the same images using blind AI review under the [Evaluation Protocol (2026-12-12)](METHOD.md).
 
+[Dataset v1.1 (2026-12-15)](datasets/README.md) is available with 50 images. The results below use **Dataset v1 (2026-11-19)**.
+
 ## Results
 
 <!-- scores -->
@@ -43,11 +45,11 @@ Open a crop to inspect it at full size. The numbers below the outputs are three-
 
 Use each image’s `panelColumns` in the key to identify the tools. The letters in the panels are unrelated to the three review passes.
 
-## Dataset v1
+## Dataset v1 (2026-11-19)
 
 We screened 100 candidates from Goku OpenLab’s Nano Banana Pro collection in a fixed pseudorandom order and kept 40 with a visible bottom-right sparkle. This measures removal on marked images. It cannot tell us how tools treat unmarked images or how often Gemini adds a watermark.
 
-[Source and selection](datasets/README.md) · [Screening log](datasets/sampling.json) · [Run details](runs/2026-11-19-v1/run.json)
+[Source and selection](datasets/README.md#dataset-v1-2026-11-19) · [Screening log](datasets/sampling.json) · [Run details](runs/2026-11-19-v1/run.json)
 
 ## Review of the November 19, 2026 run
 
