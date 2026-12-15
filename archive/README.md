@@ -27,7 +27,7 @@ Higher scores mean less visible residue and less damage. **No detection** counts
 
 The judge inspects the bottom-right 384 × 384 pixels. A visible sparkle earns 0 points, a trace found only by comparing with the input earns 50, and no visible trace earns 100. New damage to structure or surface texture costs half the base score per category. We average three blind passes per image, then all image scores.
 
-[Evaluation Protocol (2026-12-12)](../METHOD.md) · [Judge prompts](../judge.json) · [Recorded observations](../judgments/2026-12-12)
+[Evaluation Protocol (2026-12-12)](../eval_protocol.md) · [Judge prompts](../judge.json) · [Recorded observations](../judgments/2026-12-12)
 
 ## Examples
 

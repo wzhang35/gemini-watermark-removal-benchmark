@@ -2,7 +2,7 @@
 
 How well can a tool remove the Gemini sparkle without damaging nearby details? On **December 15, 2026**, the GemClean team tested four public websites, including our own, on the same 50 marked images.
 
-[Dataset v1.1 (2026-12-15)](datasets/README.md) · [Evaluation Protocol (2026-12-12)](METHOD.md) · AI judge **GPT 6.3 Astra**
+[Dataset v1.1 (2026-12-15)](datasets/README.md) · [Evaluation Protocol (2026-12-12)](eval_protocol.md) · AI judge **GPT 6.3 Astra**
 
 ## Results
 

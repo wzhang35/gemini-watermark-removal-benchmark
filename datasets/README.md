@@ -57,4 +57,4 @@ The [screening log](sampling.json) records the revision, order, counts and indiv
 
 Goku OpenLab declares [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for its Nano Banana Pro collection. This attribution applies only to that collection.
 
-[Benchmark](../README.md) · [Evaluation Protocol (2026-12-12)](../METHOD.md)
+[Benchmark](../README.md) · [Evaluation Protocol (2026-12-12)](../eval_protocol.md)
