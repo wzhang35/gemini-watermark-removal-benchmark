@@ -1,6 +1,6 @@
 # Gemini Visible Watermark Removal Benchmark
 
-How well can a tool remove the Gemini sparkle without damaging nearby details? On **December 15, 2026**, the GemClean team tested four public websites, including our own, on the same 50 marked images.
+How well can a tool remove the Gemini sparkle without damaging nearby details? On **December 15, 2026**, the [GemClean team](https://gemclean.app/) tested four public websites, including our own, on the same 50 marked images.
 
 [Dataset v1.1 (2026-12-15)](datasets/README.md) · [Evaluation Protocol (2026-12-12)](eval_protocol.md) · AI judge **GPT 6.3 Astra**
 
@@ -10,10 +10,10 @@ How well can a tool remove the Gemini sparkle without damaging nearby details? O
 
 | Method | Score / 100 ↑ | Zero-score images ↓ | No detection ↓ |
 | --- | ---: | ---: | ---: |
-| GemClean | 87.3 | 0 | 0 |
-| geminiwatermark.io | 30.2 | 23 | 0 |
-| geminiwatermarkremover.io | 23.3 | 27 | 0 |
-| gradually.ai | 13.7 | 37 | 19 |
+| [GemClean](https://gemclean.app/) | 87.3 | 0 | 0 |
+| [geminiwatermark.io](https://geminiwatermark.io/) | 30.2 | 23 | 0 |
+| [geminiwatermarkremover.io](https://geminiwatermarkremover.io/) | 23.3 | 27 | 0 |
+| [gradually.ai](https://www.gradually.ai/en/gemini-watermark-remover/) | 13.7 | 37 | 19 |
 
 [Dataset v1.1](datasets/v1.1.csv) · [Run details](runs/2026-12-15-v1.1/run.json) · [Per-image scores](runs/2026-12-15-v1.1/scores.csv) · [Tool responses](runs/2026-12-15-v1.1/results.csv)
 

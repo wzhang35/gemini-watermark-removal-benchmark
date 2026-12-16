@@ -248,7 +248,10 @@ def report(runs, cache, write, selected=None):
             score = mean(averages)
             missing = sum(not r['key'] for r in data)
             zeros = sum(not any(values) for values in matrix)
-            lines.append((-score, f'| {label} | {score:.1f} | {zeros} | {missing} |'))
+            title = label
+            if folder.parent.parent == ROOT and method.get('url'):
+                title = f"[{label}]({method['url']})"
+            lines.append((-score, f'| {title} | {score:.1f} | {zeros} | {missing} |'))
             print(' ', label, f'{score:.2f}', 'passes', *(f'{m:.2f}' for m in averages),
                   'zero scores', zeros, 'no detection', missing)
         render(folder / 'scores.csv', as_csv(results), write)

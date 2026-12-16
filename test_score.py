@@ -80,6 +80,19 @@ class ScoreTests(unittest.TestCase):
             score.validate_method(dict(m, started_at='2026-11-19T10:00:00+08:00',
                                        finished_at='2026-11-19T09:00:00+08:00'), data, cases)
 
+    def test_leaderboard_links(self):
+        runs, _ = score.load_runs()
+        for folder, meta, _ in runs.values():
+            base = folder.parent.parent
+            page = (base / 'README.md').read_text(encoding='utf-8')
+            board = page.split(score.BEGIN)[1].split(score.END)[0]
+            for method in meta['methods']:
+                label = method['method']
+                if base == score.ROOT and method.get('url'):
+                    self.assertIn(f"| [{label}]({method['url']}) |", board)
+                else:
+                    self.assertIn(f"| {label} |", board)
+
     def test_dataset_links(self):
         runs, _ = score.load_runs()
         for folder, meta, _ in runs.values():
